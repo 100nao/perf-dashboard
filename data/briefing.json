@@ -40,10 +40,10 @@
         "note": ""
       },
       {
-        "id": "dome-2026-12-05-c7ff0741",
+        "id": "dome-2026-12-05-76009368",
         "date_start": "2026-12-05",
         "date_end": "2026-12-06",
-        "name": "YOASOBI ASIA 10-CITY DOME & STADIUM TOUR 2026-2027 “超惑星”",
+        "name": "YOASOBI 11-CITY ASIA-OCEANIA TOUR 2026-2027 “超惑星/SUPER PLANET”",
         "category": "コンサート",
         "prefecture": "東京都",
         "venue": "東京ドーム",
@@ -895,6 +895,21 @@
         "note": "例年4月13日から15日です。その年の正式発表は別途確認してください。"
       },
       {
+        "id": "dome-2027-04-18-aa803069",
+        "date_start": "2027-04-18",
+        "date_end": "2027-04-20",
+        "name": "SixTONES「1'MM AHEAD」",
+        "category": "コンサート",
+        "prefecture": "東京都",
+        "venue": "東京ドーム",
+        "scale": "ドーム",
+        "source_country": "",
+        "source": "https://starto.jp/s/p/live/10632?tab=schedule",
+        "announced_date": "",
+        "status": "",
+        "note": ""
+      },
+      {
         "id": "dome-2027-04-22-95272a01",
         "date_start": "2027-04-22",
         "date_end": "2027-04-22",
@@ -1545,7 +1560,7 @@
     ],
     "items": [
       {
-        "id": "news-ed043fb5",
+        "id": "news-7862e52d",
         "date": "2026-12-04",
         "dateLabel": "12/4（金）",
         "weekday": "金",
@@ -1556,14 +1571,134 @@
         "theme": "domestic",
         "themeLabel": "旅行業界",
         "highlight": false,
-        "headline": "木村観光庁長官、「事前防災の取り組みを」 防災庁発足で要請",
-        "body": "11月2日の防災庁の発足により、細野豪志防災相が地方自治体、政府の各府省庁に対し、「事前防災徹底のための緊急要請」を発出した。これを受け、観光庁も業界の各関係団体に周知を展開。11月18日に開かれた観光庁の定例会見では",
+        "headline": "訪日客の大半が「SNSの影響」で訪問決定 運輸総研、12月17日に調査結果を報告",
+        "body": "運輸総合研究所は11月25日、訪日外国人旅行者の行動にSNSとインフルエンサーが与える影響についての研究成果を発表した。12月17日に開く「第167回 運輸政策コロキウム」で、調査・分析の詳細を報告する。 調査では、",
         "note": "",
         "noteLabel": "",
         "sources": [
           {
-            "url": "https://www.kankokeizai.com/2612040630kks/",
+            "url": "https://www.kankokeizai.com/2612041900kks/",
             "label": "kankokeizai.com"
+          }
+        ],
+        "companies": false
+      },
+      {
+        "id": "news-f960cde8",
+        "date": "2026-12-04",
+        "dateLabel": "12/4（金）",
+        "weekday": "金",
+        "feed": "industry",
+        "feedLabel": "観光経済新聞",
+        "category": "旅行業界",
+        "categoryLabel": "旅行業界",
+        "theme": "domestic",
+        "themeLabel": "旅行業界",
+        "highlight": false,
+        "headline": "訪日客の取り込み強化 京浜急行電鉄、台湾の鉄道２社と連携",
+        "body": "会員向け記事です。 無料登録して全文を読む ログインして全文を読む",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://www.kankokeizai.com/2612041230ks/",
+            "label": "kankokeizai.com"
+          }
+        ],
+        "companies": false
+      },
+      {
+        "id": "news-53195882",
+        "date": "2026-12-04",
+        "dateLabel": "12/4（金）",
+        "weekday": "金",
+        "feed": "industry",
+        "feedLabel": "観光経済新聞",
+        "category": "旅行業界",
+        "categoryLabel": "旅行業界",
+        "theme": "domestic",
+        "themeLabel": "旅行業界",
+        "highlight": false,
+        "headline": "観光経済新聞チャンネル【アーカイブ動画】",
+        "body": "観光経済新聞チャンネルとは 観光経済新聞社は、日本の観光業界と地域の活性化に貢献するという思いのもと、2023年10月から「観光経済新聞チャンネル」をスタートしました。私どもの経営理念は、「あすの経営に役立つ情報とノウ",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://www.kankokeizai.com/2611011800kks-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/",
+            "label": "kankokeizai.com"
+          }
+        ],
+        "companies": false
+      },
+      {
+        "id": "news-052a3b3e",
+        "date": "2026-12-04",
+        "dateLabel": "12/4（金）",
+        "weekday": "金",
+        "feed": "industry",
+        "feedLabel": "観光経済新聞",
+        "category": "🌐 海外OTA",
+        "categoryLabel": "🌐 海外OTA",
+        "theme": "overseas",
+        "themeLabel": "海外OTA",
+        "highlight": false,
+        "headline": "楽天トラベル 「Rakuten AI」にレンタカー予約機能を追加 自然言語で検索可能に",
+        "body": "楽天トラベルはこのほど、AIエージェント「Rakuten AI」に、自然言語でレンタカーの検索・予約ができる機能を追加した。乗車人数や車種、オプションなどの希望条件を細かく指定できるほか、ユーザーとの対話からレンタカー",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://www.kankokeizai.com/2612041200kks/",
+            "label": "kankokeizai.com"
+          }
+        ],
+        "companies": true
+      },
+      {
+        "id": "news-5f0274fa",
+        "date": "2026-12-04",
+        "dateLabel": "12/4（金）",
+        "weekday": "金",
+        "feed": "industry",
+        "feedLabel": "スカイバジェット",
+        "category": "✈️ 国際線",
+        "categoryLabel": "✈️ 国際線",
+        "theme": "flights",
+        "themeLabel": "新規フライト情報",
+        "highlight": false,
+        "headline": "新生「パン・アメリカン航空（パンナム航空）」、米運輸省に運航許可を申請 A320型機でチャーター便から再始動へ",
+        "body": "",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://sky-budget.com/2026/12/04/new-pan-american-airways-applies-to-u-s-department-of-transportation-for-operating-authority/",
+            "label": "sky-budget.com"
+          }
+        ],
+        "companies": false
+      },
+      {
+        "id": "news-1d273609",
+        "date": "2026-12-04",
+        "dateLabel": "12/4（金）",
+        "weekday": "金",
+        "feed": "industry",
+        "feedLabel": "Aviation Wire",
+        "category": "旅行業界",
+        "categoryLabel": "旅行業界",
+        "theme": "domestic",
+        "themeLabel": "旅行業界",
+        "highlight": false,
+        "headline": "成田空港、除雪車の公開訓練 年数回の出動に備え“冬支度”",
+        "body": "成田空港を運営する成田国際空港会社（NAA）は12月4日、除雪車の公開訓練を実施した。冬季の降雪に備え、滑走路の除雪を想定したもので、整備地区にある格納庫前の駐機場（エプロン）で、滑走路の全幅を一度に除雪する21台の編",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://www.aviationwire.jp/archives/355805",
+            "label": "aviationwire.jp"
           }
         ],
         "companies": false
@@ -1588,6 +1723,30 @@
           {
             "url": "https://www.aviationwire.jp/archives/355696",
             "label": "aviationwire.jp"
+          }
+        ],
+        "companies": false
+      },
+      {
+        "id": "news-c3ce6a17",
+        "date": "2026-12-04",
+        "dateLabel": "12/4（金）",
+        "weekday": "金",
+        "feed": "industry",
+        "feedLabel": "トラシー",
+        "category": "旅行業界",
+        "categoryLabel": "旅行業界",
+        "theme": "domestic",
+        "themeLabel": "旅行業界",
+        "highlight": false,
+        "headline": "成田国際空港T1に「宗家 源吉兆庵」、12月4日リニューアルオープン 一般エリアに移転",
+        "body": "成田国際空港第1ターミナルに、「宗家 源吉兆庵」が12月4日にオープンした。 果実をまるごと生かした果実菓子をはじめ、日本の四季や繊細さを感じられる和菓子を販売する。 場所は第1ターミナル本館4階一般エリアAIRPORT",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://www.traicy.com/posts/20261204394682/",
+            "label": "traicy.com"
           }
         ],
         "companies": false
@@ -1641,34 +1800,10 @@
         "companies": false
       },
       {
-        "id": "news-85ff26bc",
-        "date": "2026-12-03",
-        "dateLabel": "12/3（木）",
-        "weekday": "木",
-        "feed": "industry",
-        "feedLabel": "観光経済新聞",
-        "category": "旅行業界",
-        "categoryLabel": "旅行業界",
-        "theme": "domestic",
-        "themeLabel": "旅行業界",
-        "highlight": false,
-        "headline": "観光経済新聞チャンネル【アーカイブ動画】",
-        "body": "観光経済新聞チャンネルとは 観光経済新聞社は、日本の観光業界と地域の活性化に貢献するという思いのもと、2023年10月から「観光経済新聞チャンネル」をスタートしました。私どもの経営理念は、「あすの経営に役立つ情報とノウ",
-        "note": "",
-        "noteLabel": "",
-        "sources": [
-          {
-            "url": "https://www.kankokeizai.com/2611011800kks-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/",
-            "label": "kankokeizai.com"
-          }
-        ],
-        "companies": false
-      },
-      {
-        "id": "news-7d5061e7",
-        "date": "2026-12-03",
-        "dateLabel": "12/3（木）",
-        "weekday": "木",
+        "id": "news-d850bfdc",
+        "date": "2026-12-04",
+        "dateLabel": "12/4（金）",
+        "weekday": "金",
         "feed": "industry",
         "feedLabel": "Aviation Wire",
         "category": "✈️ 国際線",
@@ -1676,38 +1811,374 @@
         "theme": "flights",
         "themeLabel": "新規フライト情報",
         "highlight": false,
-        "headline": "羽田空港、国際線旅客5年5カ月ぶり前年割れ 0.1％減219万人＝8月実績",
-        "body": "羽田空港のターミナルを運営する日本空港ビルデング（9706）と東京国際空港ターミナル（TIAT）がまとめた2026年8月の国内線と国際線を合わせた総旅客数は、前年同月比2.4％減の833万4750人で、2カ月ぶりに前年",
+        "headline": "ルフトハンザ、羽田にA350-1000初便就航 100周年塗装の初号機",
+        "body": "ルフトハンザ ドイツ航空（DLH/LH）のエアバスA350-1000型機の初号機「Deutschland（ドイツ）」（登録記号D-AIFA）が12月4日、羽田空港に初飛来した。創立100周年を記念した特別塗装機で、ルフ",
         "note": "",
         "noteLabel": "",
         "sources": [
           {
-            "url": "https://www.aviationwire.jp/archives/355606",
+            "url": "https://www.aviationwire.jp/archives/355724",
             "label": "aviationwire.jp"
           }
         ],
         "companies": false
       },
       {
-        "id": "news-19efd23b",
-        "date": "2026-12-03",
-        "dateLabel": "12/3（木）",
-        "weekday": "木",
+        "id": "news-34bd898f",
+        "date": "2026-12-04",
+        "dateLabel": "12/4（金）",
+        "weekday": "金",
         "feed": "industry",
-        "feedLabel": "観光経済新聞",
+        "feedLabel": "トラシー",
         "category": "✈️ 国際線",
         "categoryLabel": "✈️ 国際線",
         "theme": "flights",
         "themeLabel": "新規フライト情報",
         "highlight": false,
-        "headline": "台湾全100スポットを巡る「台湾100Ways スタンプラリー」、2027年5月23日まで 航空券やホテル宿泊券が当たる",
-        "body": "台湾観光庁は11月24日、スタンプラリーアプリ「furari」を利用した「台湾100Ways スタンプラリー」を開始した。開催期間は2027年5月23日（日）まで。台湾各地の4エリア・全100スポットを巡ってスタンプを",
+        "headline": "チェジュ航空、東日本3路線でセール開催 片道総額15,570円から",
+        "body": "チェジュ航空は、静岡・東京/成田・仙台発着を対象としたセールを12月2日午前10時から8日午後4時59分まで販売している。 受託手荷物15キロが含まれた、STANDARD運賃の片道最低運賃は以下の通り。燃油サーチャージや",
         "note": "",
         "noteLabel": "",
         "sources": [
           {
-            "url": "https://www.kankokeizai.com/2612031900kks/",
+            "url": "https://www.traicy.com/posts/20261204394704/",
+            "label": "traicy.com"
+          }
+        ],
+        "companies": false
+      },
+      {
+        "id": "news-48b49a59",
+        "date": "2026-12-04",
+        "dateLabel": "12/4（金）",
+        "weekday": "金",
+        "feed": "industry",
+        "feedLabel": "トラシー",
+        "category": "🏨 ホテル",
+        "categoryLabel": "🏨 ホテル",
+        "theme": "openings",
+        "themeLabel": "新規開業ホテル",
+        "highlight": false,
+        "headline": "ジョン・F・ケネディ空港、新ターミナル6が12月3日に開業 総額42億ドル",
+        "body": "ニューヨーク・ニュージャージー港湾公社とJFKミレニアム・パートナーズは、ニューヨークのジョン・F・ケネディ国際空港の新ターミナル6の第1期の供用を、12月3日から開始した。 ターミナル6は2段階に分けて整備する。今回開",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://www.traicy.com/posts/20261204394708/",
+            "label": "traicy.com"
+          }
+        ],
+        "companies": false
+      },
+      {
+        "id": "news-5480984e",
+        "date": "2026-12-04",
+        "dateLabel": "12/4（金）",
+        "weekday": "金",
+        "feed": "industry",
+        "feedLabel": "トラシー",
+        "category": "✈️ 国際線",
+        "categoryLabel": "✈️ 国際線",
+        "theme": "flights",
+        "themeLabel": "新規フライト情報",
+        "highlight": false,
+        "headline": "キャセイパシフィック航空、香港〜ハルビン線を開設 2027年1月8日から週4往復",
+        "body": "キャセイパシフィック航空は、香港〜ハルビン線を2027年1月8日に開設する。 香港発、ハルビン発ともに月・水・金・日曜の週4往復を運航する。機材はエアバスA321neoを使用する。所要時間は香港発が4時間20分、ハルビン",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://www.traicy.com/posts/20261204394713/",
+            "label": "traicy.com"
+          }
+        ],
+        "companies": false
+      },
+      {
+        "id": "news-db1f2f33",
+        "date": "2026-12-04",
+        "dateLabel": "12/4（金）",
+        "weekday": "金",
+        "feed": "industry",
+        "feedLabel": "Aviation Wire",
+        "category": "✈️ 国際線",
+        "categoryLabel": "✈️ 国際線",
+        "theme": "flights",
+        "themeLabel": "新規フライト情報",
+        "highlight": false,
+        "headline": "エールフランス-KLM、「Aravel Group」に 航空会社名は維持、企業ブランド刷新",
+        "body": "エールフランス航空（AFR/AF）とKLMオランダ航空（KLM/KL）を傘下に持つエールフランス-KLMグループは現地時間12月3日、グループの企業ブランドを「Aravel Group」に変更すると発表した。エールフラ",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://www.aviationwire.jp/archives/355713",
+            "label": "aviationwire.jp"
+          }
+        ],
+        "companies": false
+      },
+      {
+        "id": "news-4c8f9a43",
+        "date": "2026-12-04",
+        "dateLabel": "12/4（金）",
+        "weekday": "金",
+        "feed": "industry",
+        "feedLabel": "スカイバジェット",
+        "category": "✈️ 国際線",
+        "categoryLabel": "✈️ 国際線",
+        "theme": "flights",
+        "themeLabel": "新規フライト情報",
+        "highlight": false,
+        "headline": "エバー航空、台北～デリー線に就航 台湾系エアライン唯一のインド直行便",
+        "body": "",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://sky-budget.com/2026/12/04/eva-air-launch-india/",
+            "label": "sky-budget.com"
+          }
+        ],
+        "companies": false
+      },
+      {
+        "id": "news-d6e0e02e",
+        "date": "2026-12-04",
+        "dateLabel": "12/4（金）",
+        "weekday": "金",
+        "feed": "industry",
+        "feedLabel": "スカイバジェット",
+        "category": "✈️ 国際線",
+        "categoryLabel": "✈️ 国際線",
+        "theme": "flights",
+        "themeLabel": "新規フライト情報",
+        "highlight": false,
+        "headline": "エバー航空、2027年4月14日より小松～台北/桃園線に787-10を期間限定投入へ",
+        "body": "",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://sky-budget.com/2026/12/04/eva-air-kmq-tpe-787-10/",
+            "label": "sky-budget.com"
+          }
+        ],
+        "companies": false
+      },
+      {
+        "id": "news-03f4211b",
+        "date": "2026-12-04",
+        "dateLabel": "12/4（金）",
+        "weekday": "金",
+        "feed": "industry",
+        "feedLabel": "トラシー",
+        "category": "旅行業界",
+        "categoryLabel": "旅行業界",
+        "theme": "domestic",
+        "themeLabel": "旅行業界",
+        "highlight": false,
+        "headline": "アートホテル成田、クリスマスビュッフェ開催 12月1日から",
+        "body": "アートホテル成田は、「GRAND NOËL ～聖夜を彩る美食の饗宴～ クリスマスフェア」を12月1日から25日まで開催する。 平日ランチと全日ディナーでは、クリスマスのケーキを模した「ミニ寿司ケーキ」を12月22日まで食",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://www.traicy.com/posts/20261204389267/",
+            "label": "traicy.com"
+          }
+        ],
+        "companies": false
+      },
+      {
+        "id": "news-abe9e4c8",
+        "date": "2026-12-04",
+        "dateLabel": "12/4（金）",
+        "weekday": "金",
+        "feed": "industry",
+        "feedLabel": "観光経済新聞",
+        "category": "🌐 海外OTA",
+        "categoryLabel": "🌐 海外OTA",
+        "theme": "overseas",
+        "themeLabel": "海外OTA",
+        "highlight": false,
+        "headline": "アゴダの訪日客「人気温泉地ランキング」 1位は由布院、2位 別府",
+        "body": "旅行プラットフォーム「Agoda」を運営するAgoda International Japan（アゴダ）は、今年12月から来年1月の宿泊を対象とした9～11月の宿泊施設検索データをもとに、「訪日旅行者に人気の温泉地ラン",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://www.kankokeizai.com/2612042000kks/",
             "label": "kankokeizai.com"
+          }
+        ],
+        "companies": true
+      },
+      {
+        "id": "news-9feadbc5",
+        "date": "2026-12-04",
+        "dateLabel": "12/4（金）",
+        "weekday": "金",
+        "feed": "industry",
+        "feedLabel": "観光経済新聞",
+        "category": "旅行業界",
+        "categoryLabel": "旅行業界",
+        "theme": "domestic",
+        "themeLabel": "旅行業界",
+        "highlight": false,
+        "headline": "【観光トピック】青森県 「冬のごちそう旅」展開",
+        "body": "青森県は、今月1日から来年3月31日までを宿泊対象期間とする特別宿泊プラン「青森冬のごちそう旅」を展開している。青森の月替わり食材4種を、趣向を凝らした料理として宿が用意する期間限定の企画で、県は早めの宿泊予約を呼び掛",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://www.kankokeizai.com/2612041400kks/",
+            "label": "kankokeizai.com"
+          }
+        ],
+        "companies": false
+      },
+      {
+        "id": "news-b2e32f1b",
+        "date": "2026-12-04",
+        "dateLabel": "12/4（金）",
+        "weekday": "金",
+        "feed": "industry",
+        "feedLabel": "観光経済新聞",
+        "category": "旅行業界",
+        "categoryLabel": "旅行業界",
+        "theme": "domestic",
+        "themeLabel": "旅行業界",
+        "highlight": false,
+        "headline": "【観光トピック】茨城県ひたちなか市 市内スポット巡る周遊プランを募集",
+        "body": "茨城県ひたちなか市は、周遊プランコンテスト2026への応募を1月11日まで受け付けている。市内の観光スポットや絶景ポイント、飲食店などを組み合わせた独自のプランを募集中だ。 テーマは「ひたちなか満喫旅～あなたのおすす",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://www.kankokeizai.com/2612041600kks/",
+            "label": "kankokeizai.com"
+          }
+        ],
+        "companies": false
+      },
+      {
+        "id": "news-2e28c799",
+        "date": "2026-12-04",
+        "dateLabel": "12/4（金）",
+        "weekday": "金",
+        "feed": "industry",
+        "feedLabel": "観光経済新聞",
+        "category": "旅行業界",
+        "categoryLabel": "旅行業界",
+        "theme": "domestic",
+        "themeLabel": "旅行業界",
+        "highlight": false,
+        "headline": "【2/18 無料オンラインセミナー】インターネット・ツーリズム―インターネットと観光の融合― 佐藤雅明氏（東海大学観光学部観光学科准教授）",
+        "body": "【第66回】 2027年2月18日（木）13：00～14：00 講師：佐藤雅明氏（東海大学観光学部観光学科准教授） 講演名：インターネット・ツーリズム―インターネットと観光の融合― 【セミナーの概要】 インターネットは「",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://www.kankokeizai.com/2611191000kks-2-2-2-2/",
+            "label": "kankokeizai.com"
+          }
+        ],
+        "companies": false
+      },
+      {
+        "id": "news-e19303de",
+        "date": "2026-12-04",
+        "dateLabel": "12/4（金）",
+        "weekday": "金",
+        "feed": "industry",
+        "feedLabel": "トラシー",
+        "category": "🏨 ホテル",
+        "categoryLabel": "🏨 ホテル",
+        "theme": "openings",
+        "themeLabel": "新規開業ホテル",
+        "highlight": false,
+        "headline": "「たびのホテルlit豊川駅前」、11月15日開業 愛知県初出店",
+        "body": "サンフロンティアホテルマネジメントは、「たびのホテルlit豊川駅前」を11月15日に開業した。 建物は地上12階建ての複合施設「FRONTIS TOYOKAWA」内。客室はダブル、ツイン、デラックスツイン、レジデンススイ",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://www.traicy.com/posts/20261204389348/",
+            "label": "traicy.com"
+          }
+        ],
+        "companies": false
+      },
+      {
+        "id": "news-eed18f29",
+        "date": "2026-12-04",
+        "dateLabel": "12/4（金）",
+        "weekday": "金",
+        "feed": "ota",
+        "feedLabel": "Skift",
+        "category": "🌐 海外OTA",
+        "categoryLabel": "🌐 海外OTA",
+        "theme": "overseas",
+        "themeLabel": "海外OTA",
+        "highlight": false,
+        "headline": "RateHawk Owner Sources Far More Thai Rooms Direct, but Hotels Carry the Rate Risk",
+        "body": "Emerging Travel Group only started signing hotels directly in Asia-Pacific in 2025, and channel managers, the software hotels use to send rates to booking sites, are its shortcut. Hotels joining this way see wholesale as extra demand, not a replacement for OTAs, and keeping their rates in line is still their problem.",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://skift.com/2026/12/04/ratehawk-owner-sources-far-more-thai-rooms-direct-but-hotels-carry-the-rate-risk/",
+            "label": "skift.com"
+          }
+        ],
+        "companies": true
+      },
+      {
+        "id": "news-cff46ee8",
+        "date": "2026-12-04",
+        "dateLabel": "12/4（金）",
+        "weekday": "金",
+        "feed": "ota",
+        "feedLabel": "Skift",
+        "category": "🌐 海外OTA",
+        "categoryLabel": "🌐 海外OTA",
+        "theme": "overseas",
+        "themeLabel": "海外OTA",
+        "highlight": false,
+        "headline": "Paris Hilton’s Hotel Group Plans 12 Properties and an HQ Staff Under 10: Exclusive",
+        "body": "Paris Hilton is co-founding her own hotel company, Human in Kind. It will use AI as a more efficient way to run the back office. Expect the first The Paris hotel in 2028.",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://skift.com/2026/12/03/paris-hiltons-hotel-group-plans-12-properties-and-an-hq-staff-under-10-exclusive/",
+            "label": "skift.com"
+          }
+        ],
+        "companies": true
+      },
+      {
+        "id": "news-7f34648e",
+        "date": "2026-12-04",
+        "dateLabel": "12/4（金）",
+        "weekday": "金",
+        "feed": "industry",
+        "feedLabel": "トラシー",
+        "category": "旅行業界",
+        "categoryLabel": "旅行業界",
+        "theme": "domestic",
+        "themeLabel": "旅行業界",
+        "highlight": false,
+        "headline": "ANA、羽田空港の「ちいかわ×ANA」コラボ店舗を12月13日で営業終了",
+        "body": "全日空商事は、羽田空港の「ちいかわ×ANA」仕様店舗の営業を12月13日で終了する。 羽田空港第2ターミナルB1階一般エリアのANA FESTA羽田B1フロアギフト店を、コラボレーショングッズのみを販売する「ちいかわ×A",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://www.traicy.com/posts/20261204394754/",
+            "label": "traicy.com"
           }
         ],
         "companies": false
@@ -1737,78 +2208,6 @@
         "companies": false
       },
       {
-        "id": "news-fff219d9",
-        "date": "2026-12-03",
-        "dateLabel": "12/3（木）",
-        "weekday": "木",
-        "feed": "industry",
-        "feedLabel": "スカイバジェット",
-        "category": "✈️ 国際線",
-        "categoryLabel": "✈️ 国際線",
-        "theme": "flights",
-        "themeLabel": "新規フライト情報",
-        "highlight": false,
-        "headline": "中国南方航空、同社初のドア付き個室型ビジネスクラスを発表 A350-900に搭載し2027年第2四半期以降に投入へ",
-        "body": "",
-        "note": "",
-        "noteLabel": "",
-        "sources": [
-          {
-            "url": "https://sky-budget.com/2026/12/03/china-southern-airlines-unveils-its-first-business-class-product-featuring-private-suites-with-doors/",
-            "label": "sky-budget.com"
-          }
-        ],
-        "companies": false
-      },
-      {
-        "id": "news-d1ea47ca",
-        "date": "2026-12-03",
-        "dateLabel": "12/3（木）",
-        "weekday": "木",
-        "feed": "industry",
-        "feedLabel": "観光経済新聞",
-        "category": "旅行業界",
-        "categoryLabel": "旅行業界",
-        "theme": "domestic",
-        "themeLabel": "旅行業界",
-        "highlight": false,
-        "headline": "ベルスター東京とホテルグルーブ新宿 年末年始に特別企画 特別メニューも展開",
-        "body": "東京都新宿区の東急歌舞伎町タワーにあるBELLUSTAR TOKYO, A Pan Pacific Hotel（ベルスター東京）と、HOTEL GROOVE SHINJUKU, A PARKROYAL Hotel（ホテ",
-        "note": "",
-        "noteLabel": "",
-        "sources": [
-          {
-            "url": "https://www.kankokeizai.com/2612031200kks/",
-            "label": "kankokeizai.com"
-          }
-        ],
-        "companies": false
-      },
-      {
-        "id": "news-1c6c432a",
-        "date": "2026-12-03",
-        "dateLabel": "12/3（木）",
-        "weekday": "木",
-        "feed": "industry",
-        "feedLabel": "トラシー",
-        "category": "✈️ 国際線",
-        "categoryLabel": "✈️ 国際線",
-        "theme": "flights",
-        "themeLabel": "新規フライト情報",
-        "highlight": false,
-        "headline": "デルタ航空、シアトル〜シンガポール線を2027年第4四半期に開設へ",
-        "body": "デルタ航空は、シアトル〜シンガポール線を2027年第4四半期に開設すると発表した。 1日1往復を運航する。機材は4クラス構成のエアバスA350−900型機を使用する。政府の認可を前提とする。 ジェフ・アリンダー ネットワ",
-        "note": "",
-        "noteLabel": "",
-        "sources": [
-          {
-            "url": "https://www.traicy.com/posts/20261203394630/",
-            "label": "traicy.com"
-          }
-        ],
-        "companies": false
-      },
-      {
         "id": "news-09a7b9f2",
         "date": "2026-12-03",
         "dateLabel": "12/3（木）",
@@ -1833,30 +2232,6 @@
         "companies": false
       },
       {
-        "id": "news-6e17d1aa",
-        "date": "2026-12-03",
-        "dateLabel": "12/3（木）",
-        "weekday": "木",
-        "feed": "industry",
-        "feedLabel": "トラシー",
-        "category": "✈️ 国際線",
-        "categoryLabel": "✈️ 国際線",
-        "theme": "flights",
-        "themeLabel": "新規フライト情報",
-        "highlight": false,
-        "headline": "デルタ航空CEO、スカイマイル会員に今後の取り組みを説明 2027年初頭に全機でWi-Fi無料化",
-        "body": "デルタ航空は11月21日、エド・バスティアン最高経営責任者（CEO）がスカイマイル会員に向けて送付したメールの内容を公開した。機内体験、路線網、会員プログラムの各分野での取り組みを説明している。 バスティアン氏は冒頭、1",
-        "note": "",
-        "noteLabel": "",
-        "sources": [
-          {
-            "url": "https://www.traicy.com/posts/20261203394424/",
-            "label": "traicy.com"
-          }
-        ],
-        "companies": false
-      },
-      {
         "id": "news-63373cdb",
         "date": "2026-12-03",
         "dateLabel": "12/3（木）",
@@ -1876,150 +2251,6 @@
           {
             "url": "https://sky-budget.com/2026/12/03/jeju-air-sale-dec2026/",
             "label": "sky-budget.com"
-          }
-        ],
-        "companies": false
-      },
-      {
-        "id": "news-2220e9ed",
-        "date": "2026-12-03",
-        "dateLabel": "12/3（木）",
-        "weekday": "木",
-        "feed": "industry",
-        "feedLabel": "トラシー",
-        "category": "✈️ 国際線",
-        "categoryLabel": "✈️ 国際線",
-        "theme": "flights",
-        "themeLabel": "新規フライト情報",
-        "highlight": false,
-        "headline": "キャセイパシフィック航空、ニューヨークJFK空港T6に初のラウンジを開設",
-        "body": "キャセイパシフィック航空は、ニューヨークにジョン・F・ケネディ国際空港のターミナル6にラウンジを、12月15日に開設する。 ニューヨークでラウンジを運営するのは初めて。これにより自社ラウンジは、香港、ロンドン/ヒースロー",
-        "note": "",
-        "noteLabel": "",
-        "sources": [
-          {
-            "url": "https://www.traicy.com/posts/20261203394588/",
-            "label": "traicy.com"
-          }
-        ],
-        "companies": false
-      },
-      {
-        "id": "news-5f1e24f3",
-        "date": "2026-12-03",
-        "dateLabel": "12/3（木）",
-        "weekday": "木",
-        "feed": "industry",
-        "feedLabel": "スカイバジェット",
-        "category": "✈️ 国際線",
-        "categoryLabel": "✈️ 国際線",
-        "theme": "flights",
-        "themeLabel": "新規フライト情報",
-        "highlight": false,
-        "headline": "エバー航空、2027年5月21日から期間限定で仙台～台北/桃園線に787-10型機を投入し機材を大型化",
-        "body": "",
-        "note": "",
-        "noteLabel": "",
-        "sources": [
-          {
-            "url": "https://sky-budget.com/2026/12/03/eva-sdj-tpe-news/",
-            "label": "sky-budget.com"
-          }
-        ],
-        "companies": false
-      },
-      {
-        "id": "news-413fc842",
-        "date": "2026-12-03",
-        "dateLabel": "12/3（木）",
-        "weekday": "木",
-        "feed": "industry",
-        "feedLabel": "観光経済新聞",
-        "category": "旅行業界",
-        "categoryLabel": "旅行業界",
-        "theme": "domestic",
-        "themeLabel": "旅行業界",
-        "highlight": false,
-        "headline": "【観光トピック】JAF香川支部 東瀬戸内で周遊イベント 電子スタンプラリー実施",
-        "body": "日本自動車連盟（JAF）香川支部は2月28日まで、東瀬戸内の各地で開催される電子スタンプラリーイベント「瀬戸内の魅力をぐるっと満喫！琴平・鳴門・倉敷周遊ドライブスタンプラリー」に協力、参加する。 主催は瀬戸内三都市広",
-        "note": "",
-        "noteLabel": "",
-        "sources": [
-          {
-            "url": "https://www.kankokeizai.com/2612031400kks/",
-            "label": "kankokeizai.com"
-          }
-        ],
-        "companies": false
-      },
-      {
-        "id": "news-9aef5eca",
-        "date": "2026-12-03",
-        "dateLabel": "12/3（木）",
-        "weekday": "木",
-        "feed": "industry",
-        "feedLabel": "観光経済新聞",
-        "category": "旅行業界",
-        "categoryLabel": "旅行業界",
-        "theme": "domestic",
-        "themeLabel": "旅行業界",
-        "highlight": false,
-        "headline": "【地域創生と観光ビジネス113】焼失から7年 首里城正殿が一般公開を開始 県観光に弾み 千葉千枝子",
-        "body": "あの衝撃の首里城焼失から7年。ついに正殿がよみがえった。伝統的な技法と最新の技術、そして県民の熱いおもいが復元作業を後押ししたのは言うまでもない。多くの知見を結集したことから、火災前よりも琉球王国時代の姿に近づいた。1",
-        "note": "",
-        "noteLabel": "",
-        "sources": [
-          {
-            "url": "https://www.kankokeizai.com/2612031600kks/",
-            "label": "kankokeizai.com"
-          }
-        ],
-        "companies": false
-      },
-      {
-        "id": "news-bbaf6d64",
-        "date": "2026-12-03",
-        "dateLabel": "12/3（木）",
-        "weekday": "木",
-        "feed": "industry",
-        "feedLabel": "観光経済新聞",
-        "category": "旅行業界",
-        "categoryLabel": "旅行業界",
-        "theme": "domestic",
-        "themeLabel": "旅行業界",
-        "highlight": false,
-        "headline": "【1/28 無料オンラインセミナー】投資物件を通じた 観光地活性の可能性～当ファンド事例を通じて～ 檜垣克己氏（地域創生ソリューション株式会社 代表取締役社長）",
-        "body": "【第65回】 2027年1月28日（木）13：00～14：00 講師：檜垣克己氏（地域創生ソリューション株式会社 代表取締役社長） 講演名：投資物件を通じた 観光地活性の可能性～当ファンド事例を通じて～ 【セミナーの概要",
-        "note": "",
-        "noteLabel": "",
-        "sources": [
-          {
-            "url": "https://www.kankokeizai.com/2610071430kks-2-2-2-2-2-2-2-3-2-2-2-3-2/",
-            "label": "kankokeizai.com"
-          }
-        ],
-        "companies": false
-      },
-      {
-        "id": "news-f5930f67",
-        "date": "2026-12-03",
-        "dateLabel": "12/3（木）",
-        "weekday": "木",
-        "feed": "industry",
-        "feedLabel": "トラシー",
-        "category": "✈️ 国際線",
-        "categoryLabel": "✈️ 国際線",
-        "theme": "flights",
-        "themeLabel": "新規フライト情報",
-        "highlight": false,
-        "headline": "PrivatPort、コントレールと提携して日本に進出 国内7空港をネットワークに追加",
-        "body": "スイスポートのビジネス航空部門であるPrivatPortは、コントレールと戦略的提携契約を締結し、日本に進出すると発表した。 対象となるのは、札幌/千歳、東京/羽田、東京/成田、名古屋/中部、大阪/関西、福岡、沖縄/那覇",
-        "note": "",
-        "noteLabel": "",
-        "sources": [
-          {
-            "url": "https://www.traicy.com/posts/20261203394499/",
-            "label": "traicy.com"
           }
         ],
         "companies": false
