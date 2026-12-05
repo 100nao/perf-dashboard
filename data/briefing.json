@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "window": {
     "start": "2026-12-01",
     "end": "2027-11-30"
   },
   "warnings": [],
   "events": {
-    "updated": "2026-12-04",
+    "updated": "2026-12-05",
     "note": "ドームの公演・試合と、日本および主な訪日市場の連休です。",
     "items": [
       {
@@ -1542,7 +1542,7 @@
     ]
   },
   "news": {
-    "updated": "2026-12-04",
+    "updated": "2026-12-05",
     "note": "旅行・航空・OTAの公開RSSです。手書きの実務メモはありません。",
     "filters": [
       {
@@ -1560,58 +1560,10 @@
     ],
     "items": [
       {
-        "id": "news-7862e52d",
-        "date": "2026-12-04",
-        "dateLabel": "12/4（金）",
-        "weekday": "金",
-        "feed": "industry",
-        "feedLabel": "観光経済新聞",
-        "category": "旅行業界",
-        "categoryLabel": "旅行業界",
-        "theme": "domestic",
-        "themeLabel": "旅行業界",
-        "highlight": false,
-        "headline": "訪日客の大半が「SNSの影響」で訪問決定 運輸総研、12月17日に調査結果を報告",
-        "body": "運輸総合研究所は11月25日、訪日外国人旅行者の行動にSNSとインフルエンサーが与える影響についての研究成果を発表した。12月17日に開く「第167回 運輸政策コロキウム」で、調査・分析の詳細を報告する。 調査では、",
-        "note": "",
-        "noteLabel": "",
-        "sources": [
-          {
-            "url": "https://www.kankokeizai.com/2612041900kks/",
-            "label": "kankokeizai.com"
-          }
-        ],
-        "companies": false
-      },
-      {
-        "id": "news-f960cde8",
-        "date": "2026-12-04",
-        "dateLabel": "12/4（金）",
-        "weekday": "金",
-        "feed": "industry",
-        "feedLabel": "観光経済新聞",
-        "category": "旅行業界",
-        "categoryLabel": "旅行業界",
-        "theme": "domestic",
-        "themeLabel": "旅行業界",
-        "highlight": false,
-        "headline": "訪日客の取り込み強化 京浜急行電鉄、台湾の鉄道２社と連携",
-        "body": "会員向け記事です。 無料登録して全文を読む ログインして全文を読む",
-        "note": "",
-        "noteLabel": "",
-        "sources": [
-          {
-            "url": "https://www.kankokeizai.com/2612041230ks/",
-            "label": "kankokeizai.com"
-          }
-        ],
-        "companies": false
-      },
-      {
-        "id": "news-53195882",
-        "date": "2026-12-04",
-        "dateLabel": "12/4（金）",
-        "weekday": "金",
+        "id": "news-88466a90",
+        "date": "2026-12-05",
+        "dateLabel": "12/5（土）",
+        "weekday": "土",
         "feed": "industry",
         "feedLabel": "観光経済新聞",
         "category": "旅行業界",
@@ -1625,35 +1577,227 @@
         "noteLabel": "",
         "sources": [
           {
-            "url": "https://www.kankokeizai.com/2611011800kks-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/",
+            "url": "https://www.kankokeizai.com/2611011800kks-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/",
             "label": "kankokeizai.com"
           }
         ],
         "companies": false
       },
       {
-        "id": "news-052a3b3e",
-        "date": "2026-12-04",
-        "dateLabel": "12/4（金）",
-        "weekday": "金",
+        "id": "news-fd72524a",
+        "date": "2026-12-05",
+        "dateLabel": "12/5（土）",
+        "weekday": "土",
         "feed": "industry",
         "feedLabel": "観光経済新聞",
-        "category": "🌐 海外OTA",
-        "categoryLabel": "🌐 海外OTA",
-        "theme": "overseas",
-        "themeLabel": "海外OTA",
+        "category": "旅行業界",
+        "categoryLabel": "旅行業界",
+        "theme": "domestic",
+        "themeLabel": "旅行業界",
         "highlight": false,
-        "headline": "楽天トラベル 「Rakuten AI」にレンタカー予約機能を追加 自然言語で検索可能に",
-        "body": "楽天トラベルはこのほど、AIエージェント「Rakuten AI」に、自然言語でレンタカーの検索・予約ができる機能を追加した。乗車人数や車種、オプションなどの希望条件を細かく指定できるほか、ユーザーとの対話からレンタカー",
+        "headline": "沖縄県、10月の入域観光客 前年比4.3％減少",
+        "body": "沖縄県がこのほど公表した今年10月の入域観光客数（速報）は前年同月比4.3％減の94万3600人。ただ、同月としては過去２番目の高水準だった。 このうち国内客は同3.3％減の70万1100人。「修学旅行シーズンを迎え",
         "note": "",
         "noteLabel": "",
         "sources": [
           {
-            "url": "https://www.kankokeizai.com/2612041200kks/",
+            "url": "https://www.kankokeizai.com/2612051130kks/",
+            "label": "kankokeizai.com"
+          }
+        ],
+        "companies": false
+      },
+      {
+        "id": "news-04be03e5",
+        "date": "2026-12-05",
+        "dateLabel": "12/5（土）",
+        "weekday": "土",
+        "feed": "industry",
+        "feedLabel": "トラシー",
+        "category": "旅行業界",
+        "categoryLabel": "旅行業界",
+        "theme": "domestic",
+        "themeLabel": "旅行業界",
+        "highlight": false,
+        "headline": "東京プリンスホテル、「ショコラ×いちご アフタヌーンティー」を提供 12月1日から",
+        "body": "東京プリンスホテルは、「ショコラ×いちご アフタヌーンティー」を12月1日から2027年3月12日までの期間限定で提供する。 アフタヌーンティースタンドの上段には、濃厚なチョコレートテリーヌにヴァローナチョコレートクリー",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://www.traicy.com/posts/20261205387459/",
+            "label": "traicy.com"
+          }
+        ],
+        "companies": false
+      },
+      {
+        "id": "news-b8d9b908",
+        "date": "2026-12-05",
+        "dateLabel": "12/5（土）",
+        "weekday": "土",
+        "feed": "industry",
+        "feedLabel": "トラシー",
+        "category": "旅行業界",
+        "categoryLabel": "旅行業界",
+        "theme": "domestic",
+        "themeLabel": "旅行業界",
+        "highlight": false,
+        "headline": "ホテル日航大阪、「冬のごちそうフルーツ アフタヌーンティーセット」を提供 12月1日から",
+        "body": "ホテル日航大阪は、「冬のごちそうフルーツ アフタヌーンティーセット」を12月1日から2027年1月31日まで提供する。 スイーツは、「タルトタタン」や「柿とレーズンのバターサンド」、「苺のミルフィーユ」など全7品を提供す",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://www.traicy.com/posts/20261205387436/",
+            "label": "traicy.com"
+          }
+        ],
+        "companies": false
+      },
+      {
+        "id": "news-7255301f",
+        "date": "2026-12-05",
+        "dateLabel": "12/5（土）",
+        "weekday": "土",
+        "feed": "industry",
+        "feedLabel": "観光経済新聞",
+        "category": "旅行業界",
+        "categoryLabel": "旅行業界",
+        "theme": "domestic",
+        "themeLabel": "旅行業界",
+        "highlight": false,
+        "headline": "【観光トピック】滋賀県など 桃鉄との連携企画 「総資産」中間発表",
+        "body": "滋賀県とびわこビジターズビューローは11月16日、人気ゲーム「桃太郎電鉄」と連携した県内周遊企画「桃鉄とびわ湖一周！目指せ！近江の億万長者」の「総資産」ランキングを中間発表した。11月12日時点の首位は、ゲーム内資産3",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://www.kankokeizai.com/2612050900kks/",
+            "label": "kankokeizai.com"
+          }
+        ],
+        "companies": false
+      },
+      {
+        "id": "news-1b55d30c",
+        "date": "2026-12-05",
+        "dateLabel": "12/5（土）",
+        "weekday": "土",
+        "feed": "industry",
+        "feedLabel": "観光経済新聞",
+        "category": "旅行業界",
+        "categoryLabel": "旅行業界",
+        "theme": "domestic",
+        "themeLabel": "旅行業界",
+        "highlight": false,
+        "headline": "【月別取扱額9月】日本旅行 総計・国内とも減少",
+        "body": "日本旅行の今年9月の販売は、総計で前年同月比3.8％減の309億5327万円。国内旅行が同9.7％減の180億8351万円。海外旅行が前年並みだった。 国内旅行の内訳は、団体が同9.5％減の41億2977万円、企画商",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://www.kankokeizai.com/2612050800kks-2/",
             "label": "kankokeizai.com"
           }
         ],
         "companies": true
+      },
+      {
+        "id": "news-eae825ca",
+        "date": "2026-12-05",
+        "dateLabel": "12/5（土）",
+        "weekday": "土",
+        "feed": "industry",
+        "feedLabel": "観光経済新聞",
+        "category": "旅行業界",
+        "categoryLabel": "旅行業界",
+        "theme": "domestic",
+        "themeLabel": "旅行業界",
+        "highlight": false,
+        "headline": "【体験型観光が日本を変える468】ふれあい交流が旅全体の評価に 藤澤安良",
+        "body": "11月19日、中国・深セン市で行われたＡＰＥＣ首脳会議の場で、史上初の米国、中国、ロシア3カ国首脳会談が開かれ、3首脳は共同文書「平和宣言」を発表した。 冷戦終結以降、対立と制裁を続けてきた核保有三大国が一堂に会し、",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://www.kankokeizai.com/2612051000kks/",
+            "label": "kankokeizai.com"
+          }
+        ],
+        "companies": false
+      },
+      {
+        "id": "news-08e0e3e4",
+        "date": "2026-12-05",
+        "dateLabel": "12/5（土）",
+        "weekday": "土",
+        "feed": "industry",
+        "feedLabel": "観光経済新聞",
+        "category": "旅行業界",
+        "categoryLabel": "旅行業界",
+        "theme": "domestic",
+        "themeLabel": "旅行業界",
+        "highlight": false,
+        "headline": "「ナイトタイム観光」の今後を探る 東京都が12月14日に第1回フォーラムを開催 参加費無料、定員100名",
+        "body": "東京都は12月14日、ナイトタイムにおける観光の活性化を目的とした「第1回 ナイトタイム観光フォーラム」をワテラスコモン ホール（千代田区神田淡路町）で開く。時間は16時から18時30分まで。参加費は無料で、定員は先着",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://www.kankokeizai.com/2611271330kks-2-2-2-2-2-2-2-2/",
+            "label": "kankokeizai.com"
+          }
+        ],
+        "companies": false
+      },
+      {
+        "id": "news-33eea74c",
+        "date": "2026-12-05",
+        "dateLabel": "12/5（土）",
+        "weekday": "土",
+        "feed": "industry",
+        "feedLabel": "観光経済新聞",
+        "category": "旅行業界",
+        "categoryLabel": "旅行業界",
+        "theme": "domestic",
+        "themeLabel": "旅行業界",
+        "highlight": false,
+        "headline": "HIS 日本相撲協会とパートナー契約締結 国内・外国人客向けに観戦ツアー発売",
+        "body": "エイチ・アイ・エス（HIS）はこのほど、日本相撲協会とオフィシャルパートナー契約を締結した。2027年1月場所（東京・両国国技館）を皮切りに、国内・訪日外国人客向けの観戦ツアーを順次発売する。 相撲観戦は近年、訪日外",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://www.kankokeizai.com/2612051330kks/",
+            "label": "kankokeizai.com"
+          }
+        ],
+        "companies": true
+      },
+      {
+        "id": "news-ea7c7e2d",
+        "date": "2026-12-05",
+        "dateLabel": "12/5（土）",
+        "weekday": "土",
+        "feed": "ota",
+        "feedLabel": "Skift",
+        "category": "✈️ 国際線",
+        "categoryLabel": "✈️ 国際線",
+        "theme": "flights",
+        "themeLabel": "新規フライト情報",
+        "highlight": false,
+        "headline": "Airline Price-Fixing Lawsuits: What to Know About ATPCO and Fares",
+        "body": "Class action lawsuits filed in three states accuse airlines and ATPCO of rebuilding a fare-sharing arrangement that was curbed by the government in the 1990s.",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://skift.com/2026/12/04/atpco-airlines-class-action-lawsuits-explained/",
+            "label": "skift.com"
+          }
+        ],
+        "companies": false
       },
       {
         "id": "news-5f0274fa",
@@ -1728,7 +1872,7 @@
         "companies": false
       },
       {
-        "id": "news-c3ce6a17",
+        "id": "news-0a292dcd",
         "date": "2026-12-04",
         "dateLabel": "12/4（金）",
         "weekday": "金",
@@ -1739,13 +1883,13 @@
         "theme": "domestic",
         "themeLabel": "旅行業界",
         "highlight": false,
-        "headline": "成田国際空港T1に「宗家 源吉兆庵」、12月4日リニューアルオープン 一般エリアに移転",
-        "body": "成田国際空港第1ターミナルに、「宗家 源吉兆庵」が12月4日にオープンした。 果実をまるごと生かした果実菓子をはじめ、日本の四季や繊細さを感じられる和菓子を販売する。 場所は第1ターミナル本館4階一般エリアAIRPORT",
+        "headline": "変なホテル大阪 心斎橋、辛ラーメンとコラボ 漢江ラーメン体験を提供",
+        "body": "変なホテル大阪 心斎橋は、「辛ラーメン」の発売40周年を記念したコラボを、11月20日から2027年5月31日まで実施する。 ロビーを「辛ラーメン」のデザインで装飾する。宿泊者専用ラウンジでは「辛ラーメン」の袋麺を専用の",
         "note": "",
         "noteLabel": "",
         "sources": [
           {
-            "url": "https://www.traicy.com/posts/20261204394682/",
+            "url": "https://www.traicy.com/posts/20261204389269/",
             "label": "traicy.com"
           }
         ],
@@ -1824,31 +1968,31 @@
         "companies": false
       },
       {
-        "id": "news-34bd898f",
+        "id": "news-cc2a66dd",
         "date": "2026-12-04",
         "dateLabel": "12/4（金）",
         "weekday": "金",
         "feed": "industry",
         "feedLabel": "トラシー",
-        "category": "✈️ 国際線",
-        "categoryLabel": "✈️ 国際線",
-        "theme": "flights",
-        "themeLabel": "新規フライト情報",
+        "category": "旅行業界",
+        "categoryLabel": "旅行業界",
+        "theme": "domestic",
+        "themeLabel": "旅行業界",
         "highlight": false,
-        "headline": "チェジュ航空、東日本3路線でセール開催 片道総額15,570円から",
-        "body": "チェジュ航空は、静岡・東京/成田・仙台発着を対象としたセールを12月2日午前10時から8日午後4時59分まで販売している。 受託手荷物15キロが含まれた、STANDARD運賃の片道最低運賃は以下の通り。燃油サーチャージや",
+        "headline": "ホテルヒューイット甲子園、クリスマスアフタヌーンティーを提供 12月1日から",
+        "body": "ホテルヒューイット甲子園は、紅茶専門店「MLESNA TEA HOUSE」とコラボして「クリスマスアフタヌーンティー with MLESNA」を12月1日から25日まで提供する。 1段目はローストビーフのX'masプティ",
         "note": "",
         "noteLabel": "",
         "sources": [
           {
-            "url": "https://www.traicy.com/posts/20261204394704/",
+            "url": "https://www.traicy.com/posts/20261204388612/",
             "label": "traicy.com"
           }
         ],
         "companies": false
       },
       {
-        "id": "news-48b49a59",
+        "id": "news-70dcc653",
         "date": "2026-12-04",
         "dateLabel": "12/4（金）",
         "weekday": "金",
@@ -1859,37 +2003,37 @@
         "theme": "openings",
         "themeLabel": "新規開業ホテル",
         "highlight": false,
-        "headline": "ジョン・F・ケネディ空港、新ターミナル6が12月3日に開業 総額42億ドル",
-        "body": "ニューヨーク・ニュージャージー港湾公社とJFKミレニアム・パートナーズは、ニューヨークのジョン・F・ケネディ国際空港の新ターミナル6の第1期の供用を、12月3日から開始した。 ターミナル6は2段階に分けて整備する。今回開",
+        "headline": "コンフォートホテル熊本新市街、10月26日をもって閉館",
+        "body": "コンフォートホテル熊本新市街は、10月26日のチェックアウトをもって閉館した。 客室数は157室。2008年3月に開業から18年にわたり、営業を行っていた。2018年2月にはリニューアルオープンし、客室や朝食コーナー、ロ",
         "note": "",
         "noteLabel": "",
         "sources": [
           {
-            "url": "https://www.traicy.com/posts/20261204394708/",
+            "url": "https://www.traicy.com/posts/20261204388077/",
             "label": "traicy.com"
           }
         ],
         "companies": false
       },
       {
-        "id": "news-5480984e",
+        "id": "news-da77511d",
         "date": "2026-12-04",
         "dateLabel": "12/4（金）",
         "weekday": "金",
         "feed": "industry",
         "feedLabel": "トラシー",
-        "category": "✈️ 国際線",
-        "categoryLabel": "✈️ 国際線",
-        "theme": "flights",
-        "themeLabel": "新規フライト情報",
+        "category": "旅行業界",
+        "categoryLabel": "旅行業界",
+        "theme": "domestic",
+        "themeLabel": "旅行業界",
         "highlight": false,
-        "headline": "キャセイパシフィック航空、香港〜ハルビン線を開設 2027年1月8日から週4往復",
-        "body": "キャセイパシフィック航空は、香港〜ハルビン線を2027年1月8日に開設する。 香港発、ハルビン発ともに月・水・金・日曜の週4往復を運航する。機材はエアバスA321neoを使用する。所要時間は香港発が4時間20分、ハルビン",
+        "headline": "クルーズ、不正アクセスで個人情報が流出 ホテル宿泊者のバスポート番号など約4,000件",
+        "body": "クルーズは、クラウドサーバー環境が第三者による不正アクセスを受け、個人情報を含む情報の一部が外部に流出したと発表した。 不正アクセスは11月23日から26日にかけて行われ、業務用クラウドサービス上に保存されていたファイル",
         "note": "",
         "noteLabel": "",
         "sources": [
           {
-            "url": "https://www.traicy.com/posts/20261204394713/",
+            "url": "https://www.traicy.com/posts/20261204395186/",
             "label": "traicy.com"
           }
         ],
@@ -1968,7 +2112,7 @@
         "companies": false
       },
       {
-        "id": "news-03f4211b",
+        "id": "news-0e8f6557",
         "date": "2026-12-04",
         "dateLabel": "12/4（金）",
         "weekday": "金",
@@ -1979,116 +2123,20 @@
         "theme": "domestic",
         "themeLabel": "旅行業界",
         "highlight": false,
-        "headline": "アートホテル成田、クリスマスビュッフェ開催 12月1日から",
-        "body": "アートホテル成田は、「GRAND NOËL ～聖夜を彩る美食の饗宴～ クリスマスフェア」を12月1日から25日まで開催する。 平日ランチと全日ディナーでは、クリスマスのケーキを模した「ミニ寿司ケーキ」を12月22日まで食",
+        "headline": "アパホテル〈富士中央〉、営業終了",
+        "body": "アパホテル〈富士中央〉は、11月30日のチェックアウトをもって営業を終了した。 富士ポートホテルを、2014年4月にリブランドしてオープンしていた。本館は2006年8月、別館は1991年4月に竣工。建物は地上9階建て、客",
         "note": "",
         "noteLabel": "",
         "sources": [
           {
-            "url": "https://www.traicy.com/posts/20261204389267/",
+            "url": "https://www.traicy.com/posts/20261204388663/",
             "label": "traicy.com"
           }
         ],
         "companies": false
       },
       {
-        "id": "news-abe9e4c8",
-        "date": "2026-12-04",
-        "dateLabel": "12/4（金）",
-        "weekday": "金",
-        "feed": "industry",
-        "feedLabel": "観光経済新聞",
-        "category": "🌐 海外OTA",
-        "categoryLabel": "🌐 海外OTA",
-        "theme": "overseas",
-        "themeLabel": "海外OTA",
-        "highlight": false,
-        "headline": "アゴダの訪日客「人気温泉地ランキング」 1位は由布院、2位 別府",
-        "body": "旅行プラットフォーム「Agoda」を運営するAgoda International Japan（アゴダ）は、今年12月から来年1月の宿泊を対象とした9～11月の宿泊施設検索データをもとに、「訪日旅行者に人気の温泉地ラン",
-        "note": "",
-        "noteLabel": "",
-        "sources": [
-          {
-            "url": "https://www.kankokeizai.com/2612042000kks/",
-            "label": "kankokeizai.com"
-          }
-        ],
-        "companies": true
-      },
-      {
-        "id": "news-9feadbc5",
-        "date": "2026-12-04",
-        "dateLabel": "12/4（金）",
-        "weekday": "金",
-        "feed": "industry",
-        "feedLabel": "観光経済新聞",
-        "category": "旅行業界",
-        "categoryLabel": "旅行業界",
-        "theme": "domestic",
-        "themeLabel": "旅行業界",
-        "highlight": false,
-        "headline": "【観光トピック】青森県 「冬のごちそう旅」展開",
-        "body": "青森県は、今月1日から来年3月31日までを宿泊対象期間とする特別宿泊プラン「青森冬のごちそう旅」を展開している。青森の月替わり食材4種を、趣向を凝らした料理として宿が用意する期間限定の企画で、県は早めの宿泊予約を呼び掛",
-        "note": "",
-        "noteLabel": "",
-        "sources": [
-          {
-            "url": "https://www.kankokeizai.com/2612041400kks/",
-            "label": "kankokeizai.com"
-          }
-        ],
-        "companies": false
-      },
-      {
-        "id": "news-b2e32f1b",
-        "date": "2026-12-04",
-        "dateLabel": "12/4（金）",
-        "weekday": "金",
-        "feed": "industry",
-        "feedLabel": "観光経済新聞",
-        "category": "旅行業界",
-        "categoryLabel": "旅行業界",
-        "theme": "domestic",
-        "themeLabel": "旅行業界",
-        "highlight": false,
-        "headline": "【観光トピック】茨城県ひたちなか市 市内スポット巡る周遊プランを募集",
-        "body": "茨城県ひたちなか市は、周遊プランコンテスト2026への応募を1月11日まで受け付けている。市内の観光スポットや絶景ポイント、飲食店などを組み合わせた独自のプランを募集中だ。 テーマは「ひたちなか満喫旅～あなたのおすす",
-        "note": "",
-        "noteLabel": "",
-        "sources": [
-          {
-            "url": "https://www.kankokeizai.com/2612041600kks/",
-            "label": "kankokeizai.com"
-          }
-        ],
-        "companies": false
-      },
-      {
-        "id": "news-2e28c799",
-        "date": "2026-12-04",
-        "dateLabel": "12/4（金）",
-        "weekday": "金",
-        "feed": "industry",
-        "feedLabel": "観光経済新聞",
-        "category": "旅行業界",
-        "categoryLabel": "旅行業界",
-        "theme": "domestic",
-        "themeLabel": "旅行業界",
-        "highlight": false,
-        "headline": "【2/18 無料オンラインセミナー】インターネット・ツーリズム―インターネットと観光の融合― 佐藤雅明氏（東海大学観光学部観光学科准教授）",
-        "body": "【第66回】 2027年2月18日（木）13：00～14：00 講師：佐藤雅明氏（東海大学観光学部観光学科准教授） 講演名：インターネット・ツーリズム―インターネットと観光の融合― 【セミナーの概要】 インターネットは「",
-        "note": "",
-        "noteLabel": "",
-        "sources": [
-          {
-            "url": "https://www.kankokeizai.com/2611191000kks-2-2-2-2/",
-            "label": "kankokeizai.com"
-          }
-        ],
-        "companies": false
-      },
-      {
-        "id": "news-e19303de",
+        "id": "news-e0e96dde",
         "date": "2026-12-04",
         "dateLabel": "12/4（金）",
         "weekday": "金",
@@ -2099,13 +2147,13 @@
         "theme": "openings",
         "themeLabel": "新規開業ホテル",
         "highlight": false,
-        "headline": "「たびのホテルlit豊川駅前」、11月15日開業 愛知県初出店",
-        "body": "サンフロンティアホテルマネジメントは、「たびのホテルlit豊川駅前」を11月15日に開業した。 建物は地上12階建ての複合施設「FRONTIS TOYOKAWA」内。客室はダブル、ツイン、デラックスツイン、レジデンススイ",
+        "headline": "「Minn 那覇美栄橋」、10月24日開業",
+        "body": "SQUEEZEとGLC GROUPは、アパートメントホテル「Minn 那覇美栄橋」を10月24日に開業した。 フランチャイズ契約に基づき展開する。客室は全42室。全室41平方メートル、最大6名定員とした。室内には2段ベッ",
         "note": "",
         "noteLabel": "",
         "sources": [
           {
-            "url": "https://www.traicy.com/posts/20261204389348/",
+            "url": "https://www.traicy.com/posts/20261204388059/",
             "label": "traicy.com"
           }
         ],
@@ -2136,6 +2184,30 @@
         "companies": true
       },
       {
+        "id": "news-1df8d2cb",
+        "date": "2026-12-04",
+        "dateLabel": "12/4（金）",
+        "weekday": "金",
+        "feed": "ota",
+        "feedLabel": "Skift",
+        "category": "🌐 海外OTA",
+        "categoryLabel": "🌐 海外OTA",
+        "theme": "overseas",
+        "themeLabel": "海外OTA",
+        "highlight": false,
+        "headline": "Radisson Wants 500 Hotels in India by 2030. Here’s Why.",
+        "body": "Radisson Hotel Group CEO Federico González joins Seth and Sarah to discuss the company's global growth strategy, its brand architecture, and the markets shaping its future.",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://skift.com/2026/12/04/radisson-wants-500-hotels-in-india-by-2030-heres-why/",
+            "label": "skift.com"
+          }
+        ],
+        "companies": true
+      },
+      {
         "id": "news-cff46ee8",
         "date": "2026-12-04",
         "dateLabel": "12/4（金）",
@@ -2160,7 +2232,31 @@
         "companies": true
       },
       {
-        "id": "news-7f34648e",
+        "id": "news-4ee6e554",
+        "date": "2026-12-04",
+        "dateLabel": "12/4（金）",
+        "weekday": "金",
+        "feed": "ota",
+        "feedLabel": "Skift",
+        "category": "🌐 海外OTA",
+        "categoryLabel": "🌐 海外OTA",
+        "theme": "overseas",
+        "themeLabel": "海外OTA",
+        "highlight": false,
+        "headline": "Luxury Escapes CEO on Building a Travel Brand Beyond OTAs",
+        "body": "Luxury Escapes CEO and co-founder Adam Schwab joins Wil Slickers at the Skift Commerce Summit to discuss how the company has built a global travel business around exclusive inventory, packaged experiences, and customer loyalty.",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://skift.com/2026/12/04/luxury-escapes-ceo-on-building-a-travel-brand-beyond-otas/",
+            "label": "skift.com"
+          }
+        ],
+        "companies": true
+      },
+      {
+        "id": "news-d94c3f27",
         "date": "2026-12-04",
         "dateLabel": "12/4（金）",
         "weekday": "金",
@@ -2171,17 +2267,89 @@
         "theme": "domestic",
         "themeLabel": "旅行業界",
         "highlight": false,
-        "headline": "ANA、羽田空港の「ちいかわ×ANA」コラボ店舗を12月13日で営業終了",
-        "body": "全日空商事は、羽田空港の「ちいかわ×ANA」仕様店舗の営業を12月13日で終了する。 羽田空港第2ターミナルB1階一般エリアのANA FESTA羽田B1フロアギフト店を、コラボレーショングッズのみを販売する「ちいかわ×A",
+        "headline": "JTB、年末年始の旅行人数は3,889万人と予測 旅行単価は2000年以降で最高に",
+        "body": "JTB（ジェイティービー）は、年末年始（12月20日〜2027年1月5日）に1泊以上の旅行に出かける人の旅行動向見通しを発表した。 今年の年末年始は、12月26日と27日が土・日曜、2027年1月1日から3日が金曜から日",
         "note": "",
         "noteLabel": "",
         "sources": [
           {
-            "url": "https://www.traicy.com/posts/20261204394754/",
+            "url": "https://www.traicy.com/posts/20261204395154/",
             "label": "traicy.com"
           }
         ],
+        "companies": true
+      },
+      {
+        "id": "news-4d6048ab",
+        "date": "2026-12-04",
+        "dateLabel": "12/4（金）",
+        "weekday": "金",
+        "feed": "industry",
+        "feedLabel": "Aviation Wire",
+        "category": "🏨 ホテル",
+        "categoryLabel": "🏨 ホテル",
+        "theme": "openings",
+        "themeLabel": "新規開業ホテル",
+        "highlight": false,
+        "headline": "JAL、富良野に初のオーベルジュ開業 食を旅の主役に",
+        "body": "日本航空（JAL/JL、9201）がブランドを提供する宿泊設備付きレストラン「JALオーベルジュ富良野」が12月4日、北海道中富良野町の北星山森林公園エリアに開業した。JAL初のオーベルジュ事業で、地元食材を使ったフラ",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://www.aviationwire.jp/archives/355834",
+            "label": "aviationwire.jp"
+          }
+        ],
         "companies": false
+      },
+      {
+        "id": "news-b36d34f8",
+        "date": "2026-12-04",
+        "dateLabel": "12/4（金）",
+        "weekday": "金",
+        "feed": "ota",
+        "feedLabel": "Skift",
+        "category": "🌐 海外OTA",
+        "categoryLabel": "🌐 海外OTA",
+        "theme": "overseas",
+        "themeLabel": "海外OTA",
+        "highlight": false,
+        "headline": "Filings Reveal Travel’s Lobbying Push on New York’s Surveillance Pricing Rules",
+        "body": "Travel lobbying won certain carve-outs in New York City's surveillance pricing ban, but industry groups say the bill is still too harsh on discounts. Now, some groups are pressing the governor’s office in hopes that a watered-down state bill can override the city’s rules.",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://skift.com/2026/12/04/inside-push-to-soften-new-york-travel-surveillance-pricing-bans/",
+            "label": "skift.com"
+          }
+        ],
+        "companies": true
+      },
+      {
+        "id": "news-23b85548",
+        "date": "2026-12-04",
+        "dateLabel": "12/4（金）",
+        "weekday": "金",
+        "feed": "ota",
+        "feedLabel": "Skift",
+        "category": "🌐 海外OTA",
+        "categoryLabel": "🌐 海外OTA",
+        "theme": "overseas",
+        "themeLabel": "海外OTA",
+        "highlight": false,
+        "headline": "Etihad, Emirates and the Leaders Defining the Future of Gulf Travel",
+        "body": "From the future of global aviation hubs to the changing economics of hospitality, Skift Global Forum East brings together the executives making some of the most consequential decisions about travel's future in the region.",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://skift.com/2026/12/03/skift-global-forum-east-2026-speakers/",
+            "label": "skift.com"
+          }
+        ],
+        "companies": true
       },
       {
         "id": "news-e69f4649",
@@ -2206,78 +2374,6 @@
           }
         ],
         "companies": false
-      },
-      {
-        "id": "news-09a7b9f2",
-        "date": "2026-12-03",
-        "dateLabel": "12/3（木）",
-        "weekday": "木",
-        "feed": "industry",
-        "feedLabel": "スカイバジェット",
-        "category": "✈️ 国際線",
-        "categoryLabel": "✈️ 国際線",
-        "theme": "flights",
-        "themeLabel": "新規フライト情報",
-        "highlight": false,
-        "headline": "デルタ航空、シアトル〜シンガポール線を2027年第4四半期に開設 同社3番目の超長距離路線で飛行時間は最長約17時間",
-        "body": "",
-        "note": "",
-        "noteLabel": "",
-        "sources": [
-          {
-            "url": "https://sky-budget.com/2026/12/03/delat-launch-sea-sin-2027/",
-            "label": "sky-budget.com"
-          }
-        ],
-        "companies": false
-      },
-      {
-        "id": "news-63373cdb",
-        "date": "2026-12-03",
-        "dateLabel": "12/3（木）",
-        "weekday": "木",
-        "feed": "industry",
-        "feedLabel": "スカイバジェット",
-        "category": "✈️ 国際線",
-        "categoryLabel": "✈️ 国際線",
-        "theme": "flights",
-        "themeLabel": "新規フライト情報",
-        "highlight": false,
-        "headline": "チェジュ航空、韓国まで1,300円（片道総額15,550円）～の東日本3路線セールを開催中《12月～1月搭乗分》",
-        "body": "",
-        "note": "",
-        "noteLabel": "",
-        "sources": [
-          {
-            "url": "https://sky-budget.com/2026/12/03/jeju-air-sale-dec2026/",
-            "label": "sky-budget.com"
-          }
-        ],
-        "companies": false
-      },
-      {
-        "id": "news-7c831943",
-        "date": "2026-12-03",
-        "dateLabel": "12/3（木）",
-        "weekday": "木",
-        "feed": "ota",
-        "feedLabel": "Skift",
-        "category": "🌐 海外OTA",
-        "categoryLabel": "🌐 海外OTA",
-        "theme": "overseas",
-        "themeLabel": "海外OTA",
-        "highlight": false,
-        "headline": "Hotels Chasing AI Rankings May Be Measuring the Wrong Thing",
-        "body": "AI visibility is becoming a boardroom metric for hotels, with no agreed way to measure it. Dusit's experience suggests the useful number isn't a city-wide ranking but how often a hotel shows up for the specific questions its own guests ask.",
-        "note": "",
-        "noteLabel": "",
-        "sources": [
-          {
-            "url": "https://skift.com/2026/12/03/hotels-chasing-ai-rankings-may-be-measuring-the-wrong-thing/",
-            "label": "skift.com"
-          }
-        ],
-        "companies": true
       }
     ]
   }
