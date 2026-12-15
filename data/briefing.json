@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-16",
   "window": {
     "start": "2026-12-01",
     "end": "2027-11-30"
   },
   "warnings": [],
   "events": {
-    "updated": "2026-12-14",
+    "updated": "2026-12-16",
     "note": "ドームの公演・試合と、日本および主な訪日市場の連休です。",
     "items": [
       {
@@ -1572,7 +1572,7 @@
     ]
   },
   "news": {
-    "updated": "2026-12-14",
+    "updated": "2026-12-16",
     "note": "旅行・航空・OTAの公開RSSです。手書きの実務メモはありません。",
     "filters": [
       {
@@ -1590,10 +1590,58 @@
     ],
     "items": [
       {
-        "id": "news-8765ce2f",
-        "date": "2026-12-14",
-        "dateLabel": "12/14（月）",
-        "weekday": "月",
+        "id": "news-f85dd0c5",
+        "date": "2026-12-15",
+        "dateLabel": "12/15（火）",
+        "weekday": "火",
+        "feed": "industry",
+        "feedLabel": "観光経済新聞",
+        "category": "旅行業界",
+        "categoryLabel": "旅行業界",
+        "theme": "domestic",
+        "themeLabel": "旅行業界",
+        "highlight": false,
+        "headline": "関西観光本部が訪日フォーラム開催 関西誘客のヒントを",
+        "body": "関西観光本部は12月1日、大阪市中央公会堂で「ＫＡＮＳＡＩインバウンドフォーラム2026」を開催した＝写真。タイやシンガポールなど海外の観光関係者らが参加し、関西の事業者や自治体との商談会や交流会を実施した。 セミナ",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://www.kankokeizai.com/2612151500kks/",
+            "label": "kankokeizai.com"
+          }
+        ],
+        "companies": false
+      },
+      {
+        "id": "news-e04ba53a",
+        "date": "2026-12-15",
+        "dateLabel": "12/15（火）",
+        "weekday": "火",
+        "feed": "industry",
+        "feedLabel": "スカイバジェット",
+        "category": "旅行業界",
+        "categoryLabel": "旅行業界",
+        "theme": "domestic",
+        "themeLabel": "旅行業界",
+        "highlight": false,
+        "headline": "関西3空港の新会員プログラム「Soraca（ソラカ）」が本日12月15日よりサービスを開始",
+        "body": "",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://sky-budget.com/2026/12/15/soraca-start/",
+            "label": "sky-budget.com"
+          }
+        ],
+        "companies": false
+      },
+      {
+        "id": "news-220b0624",
+        "date": "2026-12-15",
+        "dateLabel": "12/15（火）",
+        "weekday": "火",
         "feed": "industry",
         "feedLabel": "観光経済新聞",
         "category": "旅行業界",
@@ -1607,17 +1655,41 @@
         "noteLabel": "",
         "sources": [
           {
-            "url": "https://www.kankokeizai.com/2611011800kks-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/",
+            "url": "https://www.kankokeizai.com/2611011800kks-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/",
             "label": "kankokeizai.com"
           }
         ],
         "companies": false
       },
       {
-        "id": "news-c9256037",
-        "date": "2026-12-14",
-        "dateLabel": "12/14（月）",
-        "weekday": "月",
+        "id": "news-39f65e81",
+        "date": "2026-12-15",
+        "dateLabel": "12/15（火）",
+        "weekday": "火",
+        "feed": "industry",
+        "feedLabel": "トラシー",
+        "category": "旅行業界",
+        "categoryLabel": "旅行業界",
+        "theme": "domestic",
+        "themeLabel": "旅行業界",
+        "highlight": false,
+        "headline": "羽田空港、JR北海道の券売機を設置 札幌駅行きの乗車券を事前購入可能に",
+        "body": "日本空港ビルデングは、羽田空港第1ターミナルと第2ターミナルの出発制限エリア内に、JR北海道の一般型券売機を12月16日から設置する。 新千歳空港へ向かう人の利便性向上が目的で、券売機ではJR北海道の新千歳空港駅から札幌",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://www.traicy.com/posts/20261215396528/",
+            "label": "traicy.com"
+          }
+        ],
+        "companies": false
+      },
+      {
+        "id": "news-aefd0c8f",
+        "date": "2026-12-15",
+        "dateLabel": "12/15（火）",
+        "weekday": "火",
         "feed": "industry",
         "feedLabel": "観光経済新聞",
         "category": "旅行業界",
@@ -1625,239 +1697,23 @@
         "theme": "domestic",
         "themeLabel": "旅行業界",
         "highlight": false,
-        "headline": "観光庁、宿泊施設の収益向上に向けたユニバーサルデザイン活用法を解説 12月16日にウェビナー",
-        "body": "観光庁は12月16日13時から14時まで、オンラインセミナー「稼働率・顧客満足度を上げる！経営戦略としてのユニバーサルデザイン」を開催する。 同庁が進める「観光地・観光産業におけるユニバーサルツーリズム促進事業」の一",
+        "headline": "東京都 「観光経営人材育成講座」の受講者を募集中 受講料無料 都立大と連携、各講座30人まで",
+        "body": "東京都は、東京都立大学と連携した「観光経営人材育成事業」の講座シリーズで、受講者の募集を行っている。東京の持続可能な観光を実現するマネジメント体制を体系的に学べる内容で、2027年1～2月にかけて、「講座①」「講座②」",
         "note": "",
         "noteLabel": "",
         "sources": [
           {
-            "url": "https://www.kankokeizai.com/2612141130kks/",
+            "url": "https://www.kankokeizai.com/2612141900kks/",
             "label": "kankokeizai.com"
           }
         ],
         "companies": false
       },
       {
-        "id": "news-e58face0",
-        "date": "2026-12-14",
-        "dateLabel": "12/14（月）",
-        "weekday": "月",
-        "feed": "industry",
-        "feedLabel": "観光経済新聞",
-        "category": "旅行業界",
-        "categoryLabel": "旅行業界",
-        "theme": "domestic",
-        "themeLabel": "旅行業界",
-        "highlight": false,
-        "headline": "観光庁、MICEの持続可能性と国際会議誘致をテーマにオンラインセミナー 12月16、21日",
-        "body": "観光庁は12月16日と21日、「コンベンションビューロー等機能高度化促進事業」の一環で、全国のコンベンションビューローや自治体などでMICEの誘致・開催支援に携わる職員などを対象にしたオンラインセミナーを開催する。",
-        "note": "",
-        "noteLabel": "",
-        "sources": [
-          {
-            "url": "https://www.kankokeizai.com/2612141030kks/",
-            "label": "kankokeizai.com"
-          }
-        ],
-        "companies": false
-      },
-      {
-        "id": "news-00a7e338",
-        "date": "2026-12-14",
-        "dateLabel": "12/14（月）",
-        "weekday": "月",
-        "feed": "industry",
-        "feedLabel": "トラシー",
-        "category": "✈️ 国際線",
-        "categoryLabel": "✈️ 国際線",
-        "theme": "flights",
-        "themeLabel": "新規フライト情報",
-        "highlight": false,
-        "headline": "楽天トラベル、「九州ふっこう応援割」を12月14日午前10時販売開始 熊本県第2弾対象",
-        "body": "楽天グループは、旅行予約サイト「楽天トラベル」で、旅行支援「九州ふっこう応援割」の熊本県第2弾の販売を、12月14日午前10時から再開する。 宿泊単体と航空券と宿泊がセットになった「ダイナミックパッケージ」が対象となる。",
-        "note": "",
-        "noteLabel": "",
-        "sources": [
-          {
-            "url": "https://www.traicy.com/posts/20261214395954/",
-            "label": "traicy.com"
-          }
-        ],
-        "companies": false
-      },
-      {
-        "id": "news-3aaf38e0",
-        "date": "2026-12-14",
-        "dateLabel": "12/14（月）",
-        "weekday": "月",
-        "feed": "industry",
-        "feedLabel": "スカイバジェット",
-        "category": "旅行業界",
-        "categoryLabel": "旅行業界",
-        "theme": "domestic",
-        "themeLabel": "旅行業界",
-        "highlight": false,
-        "headline": "成田空港、C滑走路区域整備事業で土地収用法に基づく事業認定を申請 申請区域の用地確保率は約87.7％",
-        "body": "",
-        "note": "",
-        "noteLabel": "",
-        "sources": [
-          {
-            "url": "https://sky-budget.com/2026/12/14/narita-airport-applies-for-project-certification-under-the-land-expropriation-act-for-its-runway-c-area-development-project/",
-            "label": "sky-budget.com"
-          }
-        ],
-        "companies": false
-      },
-      {
-        "id": "news-e7ee9da4",
-        "date": "2026-12-14",
-        "dateLabel": "12/14（月）",
-        "weekday": "月",
-        "feed": "industry",
-        "feedLabel": "Aviation Wire",
-        "category": "旅行業界",
-        "categoryLabel": "旅行業界",
-        "theme": "domestic",
-        "themeLabel": "旅行業界",
-        "highlight": false,
-        "headline": "成田空港、57年ぶり収用手続きへ 開港後初、C滑走路の事業認定申請",
-        "body": "成田国際空港会社（NAA）は12月14日、成田空港のC滑走路区域の整備事業について、土地収用法に基づく事業認定申請書を国土交通大臣に提出したと発表した。土地の強制収用に向けた手続きで、成田空港での事業認定申請は開港前の",
-        "note": "",
-        "noteLabel": "",
-        "sources": [
-          {
-            "url": "https://www.aviationwire.jp/archives/356388",
-            "label": "aviationwire.jp"
-          }
-        ],
-        "companies": false
-      },
-      {
-        "id": "news-c87e1133",
-        "date": "2026-12-14",
-        "dateLabel": "12/14（月）",
-        "weekday": "月",
-        "feed": "industry",
-        "feedLabel": "Aviation Wire",
-        "category": "旅行業界",
-        "categoryLabel": "旅行業界",
-        "theme": "domestic",
-        "themeLabel": "旅行業界",
-        "highlight": false,
-        "headline": "成田エクスプレス、新宿へ全列車直通 成田空港発3/13から",
-        "body": "JR東日本（東日本旅客鉄道、9020）は、成田空港駅と空港第2ビル駅を出発するすべての特急「成田エクスプレス」（N’EX）が新宿駅まで直通するようにする。2027年3月13日のダイヤ改正で実施するもので、夕方の東京－新",
-        "note": "",
-        "noteLabel": "",
-        "sources": [
-          {
-            "url": "https://www.aviationwire.jp/archives/356423",
-            "label": "aviationwire.jp"
-          }
-        ],
-        "companies": false
-      },
-      {
-        "id": "news-89633214",
-        "date": "2026-12-14",
-        "dateLabel": "12/14（月）",
-        "weekday": "月",
-        "feed": "industry",
-        "feedLabel": "観光経済新聞",
-        "category": "旅行業界",
-        "categoryLabel": "旅行業界",
-        "theme": "domestic",
-        "themeLabel": "旅行業界",
-        "highlight": false,
-        "headline": "年末に訪日の最盛期 長期・高消費の家族旅行に商機 ＪＮＴＯシンガポール事務所 吉田憲司所長",
-        "body": "シンガポールからの訪日旅行は、年末に最大の山場を迎える。現地の小中学校は2026年も11月21日から12月31日まで約6週間の学年末休暇に入り、家族そろって海外へ出かける人が増えるためだ。シンガポール統計局によると、2",
-        "note": "",
-        "noteLabel": "",
-        "sources": [
-          {
-            "url": "https://www.kankokeizai.com/2612141200kks/",
-            "label": "kankokeizai.com"
-          }
-        ],
-        "companies": false
-      },
-      {
-        "id": "news-33d0b40a",
-        "date": "2026-12-14",
-        "dateLabel": "12/14（月）",
-        "weekday": "月",
-        "feed": "industry",
-        "feedLabel": "トラシー",
-        "category": "🌐 海外OTA",
-        "categoryLabel": "🌐 海外OTA",
-        "theme": "overseas",
-        "themeLabel": "海外OTA",
-        "highlight": false,
-        "headline": "リクルート、じゃらんnetに不正アクセス 最大4,559人分の個人情報漏えいの可能性",
-        "body": "リクルートは、運営する「じゃらんnet」の関連システムで第三者による不正アクセスが発生し、「じゃらんnet」と「じゃらんレンタカー」で予約したことのある会員の個人情報の一部が外部に漏えいした可能性があると発表した。 12",
-        "note": "",
-        "noteLabel": "",
-        "sources": [
-          {
-            "url": "https://www.traicy.com/posts/20261214396374/",
-            "label": "traicy.com"
-          }
-        ],
-        "companies": true
-      },
-      {
-        "id": "news-3eee47c6",
-        "date": "2026-12-14",
-        "dateLabel": "12/14（月）",
-        "weekday": "月",
-        "feed": "industry",
-        "feedLabel": "スカイバジェット",
-        "category": "旅行業界",
-        "categoryLabel": "旅行業界",
-        "theme": "domestic",
-        "themeLabel": "旅行業界",
-        "highlight": false,
-        "headline": "ベトナム空港総公社、バンブーエアウェイズを提訴 空港使用料など約182億円の支払い求める",
-        "body": "",
-        "note": "",
-        "noteLabel": "",
-        "sources": [
-          {
-            "url": "https://sky-budget.com/2026/12/14/airports-corporation-of-vietnam-files-lawsuit-against-bamboo-airways/",
-            "label": "sky-budget.com"
-          }
-        ],
-        "companies": false
-      },
-      {
-        "id": "news-c6f14451",
-        "date": "2026-12-14",
-        "dateLabel": "12/14（月）",
-        "weekday": "月",
-        "feed": "industry",
-        "feedLabel": "トラシー",
-        "category": "✈️ 国際線",
-        "categoryLabel": "✈️ 国際線",
-        "theme": "flights",
-        "themeLabel": "新規フライト情報",
-        "highlight": false,
-        "headline": "スターラックス航空、福岡〜台北/桃園線で期間増便再追加 週13往復に",
-        "body": "スターラックス航空は、福岡〜台北/桃園線で期間増便を再追加する。 12月1日から2027年1月17日までは火・土・日曜の週3往復を増便し、週10往復を運航している。2027年1月18日から3月27日にかけては月・木曜、2",
-        "note": "",
-        "noteLabel": "",
-        "sources": [
-          {
-            "url": "https://www.traicy.com/posts/20261214396349/",
-            "label": "traicy.com"
-          }
-        ],
-        "companies": false
-      },
-      {
-        "id": "news-757f2dac",
-        "date": "2026-12-14",
-        "dateLabel": "12/14（月）",
-        "weekday": "月",
+        "id": "news-03bcb18c",
+        "date": "2026-12-15",
+        "dateLabel": "12/15（火）",
+        "weekday": "火",
         "feed": "industry",
         "feedLabel": "スカイバジェット",
         "category": "✈️ 国際線",
@@ -1865,23 +1721,23 @@
         "theme": "flights",
         "themeLabel": "新規フライト情報",
         "highlight": false,
-        "headline": "スターフライヤー、北九州～台北/桃園線の2027年夏ダイヤ航空券を12月16日発売 片道5,000円からのセールや機内サービス刷新も",
+        "headline": "日本・ウガンダ、航空当局間枠組みに署名 羽田以外の国内空港からウガンダまでの直行便の開設やコードシェアが可能に",
         "body": "",
         "note": "",
         "noteLabel": "",
         "sources": [
           {
-            "url": "https://sky-budget.com/2026/12/14/starflyer-sale-21/",
+            "url": "https://sky-budget.com/2026/12/15/japan-and-uganda-sign-framework-between-aviation-authorities/",
             "label": "sky-budget.com"
           }
         ],
         "companies": false
       },
       {
-        "id": "news-59dc2a54",
-        "date": "2026-12-14",
-        "dateLabel": "12/14（月）",
-        "weekday": "月",
+        "id": "news-f8b4abc4",
+        "date": "2026-12-15",
+        "dateLabel": "12/15（火）",
+        "weekday": "火",
         "feed": "industry",
         "feedLabel": "スカイバジェット",
         "category": "✈️ 国際線",
@@ -1889,23 +1745,23 @@
         "theme": "flights",
         "themeLabel": "新規フライト情報",
         "highlight": false,
-        "headline": "シドニー空港に乗り入れる中国エアラインが「10社」の大台に到達 深圳航空が本日2026年12月14日に深圳～シドニー線を開設",
+        "headline": "国土交通省、9年ぶり参加の国際会議「ICAN2026」で6カ国と航空枠組みに合意・署名",
         "body": "",
         "note": "",
         "noteLabel": "",
         "sources": [
           {
-            "url": "https://sky-budget.com/2026/12/14/shenzhen-airlines-launches-shenzhen-sydney-route-today-december-14-2026/",
+            "url": "https://sky-budget.com/2026/12/15/japan-aviation-news-28/",
             "label": "sky-budget.com"
           }
         ],
         "companies": false
       },
       {
-        "id": "news-36e6719b",
-        "date": "2026-12-14",
-        "dateLabel": "12/14（月）",
-        "weekday": "月",
+        "id": "news-94c9c32a",
+        "date": "2026-12-15",
+        "dateLabel": "12/15（火）",
+        "weekday": "火",
         "feed": "industry",
         "feedLabel": "Aviation Wire",
         "category": "✈️ 国際線",
@@ -1913,191 +1769,23 @@
         "theme": "flights",
         "themeLabel": "新規フライト情報",
         "highlight": false,
-        "headline": "サン・フーコック航空、777Xをベトナム初発注 最大20機、米国直行便も視野",
-        "body": "ボーイングとベトナムの新興航空会社サン・フーコック航空（SPQ/9G）は現地時間12月13日、開発中の次世代大型機777Xの長胴型777-9を最大20機発注する契約を発表した。ベトナムの航空会社が777Xを発注するのは",
+        "headline": "国交省、6カ国と航空交渉 ウズベキスタン旅客便枠7倍、ウガンダも定期便可に",
+        "body": "国土交通省航空局（JCAB）は12月14日、新たな路線運航などを可能にする航空当局間の枠組みについて、ウズベキスタンやウガンダなど6カ国との間で設定に合意・署名したと発表した。ウガンダとの間では羽田空港を除く日本国内の",
         "note": "",
         "noteLabel": "",
         "sources": [
           {
-            "url": "https://www.aviationwire.jp/archives/356404",
+            "url": "https://www.aviationwire.jp/archives/356463",
             "label": "aviationwire.jp"
           }
         ],
         "companies": false
       },
       {
-        "id": "news-c9ac4810",
-        "date": "2026-12-14",
-        "dateLabel": "12/14（月）",
-        "weekday": "月",
-        "feed": "industry",
-        "feedLabel": "トラシー",
-        "category": "✈️ 国際線",
-        "categoryLabel": "✈️ 国際線",
-        "theme": "flights",
-        "themeLabel": "新規フライト情報",
-        "highlight": false,
-        "headline": "エティハド航空、ビジネスクラスセール開催 東京発往復42万円から",
-        "body": "エティハド航空は、ビジネスクラスを対象としたセールを12月10日から15日まで開催している。 東京/成田発着の片道・往復運賃を対象に、最大20％が割引となる。搭乗期間は12月15日から2027年3月31日まで。割引は税金",
-        "note": "",
-        "noteLabel": "",
-        "sources": [
-          {
-            "url": "https://www.traicy.com/posts/20261214396371/",
-            "label": "traicy.com"
-          }
-        ],
-        "companies": false
-      },
-      {
-        "id": "news-d6d847e0",
-        "date": "2026-12-14",
-        "dateLabel": "12/14（月）",
-        "weekday": "月",
-        "feed": "industry",
-        "feedLabel": "観光経済新聞",
-        "category": "旅行業界",
-        "categoryLabel": "旅行業界",
-        "theme": "domestic",
-        "themeLabel": "旅行業界",
-        "highlight": false,
-        "headline": "【特集】キヤノンMJのトコジラミ安全認証「Valpas」 人流回復・インバウンド急増に伴う「トコジラミ」被害を予防",
-        "body": "旅館・ホテルのリスクの一つ「トコジラミ」。ひとたび被害が起きると客室の売り止めによる売り上げ、利益の損失や、口コミによる悪評の拡大など、影響は計り知れない。そんな悩みに先回りして手を打てる製品が、日本の旅館・ホテルで広",
-        "note": "",
-        "noteLabel": "",
-        "sources": [
-          {
-            "url": "https://www.kankokeizai.com/2612140900kks/",
-            "label": "kankokeizai.com"
-          }
-        ],
-        "companies": false
-      },
-      {
-        "id": "news-e8aae91c",
-        "date": "2026-12-14",
-        "dateLabel": "12/14（月）",
-        "weekday": "月",
-        "feed": "industry",
-        "feedLabel": "観光経済新聞",
-        "category": "旅行業界",
-        "categoryLabel": "旅行業界",
-        "theme": "domestic",
-        "themeLabel": "旅行業界",
-        "highlight": false,
-        "headline": "【2/25 無料オンラインセミナー】Canva入門編！観光業界のためのSNS投稿・動画制作入門 新井英里氏（株式会社toU 取締役）",
-        "body": "【第67回】 2027年2月25日（木）13：00～14：00 講師：新井英里氏（株式会社toU 取締役） 講演名：Canva入門編！観光業界のためのSNS投稿・動画制作入門 【セミナーの概要】 宿泊施設・自治体・観光協",
-        "note": "",
-        "noteLabel": "",
-        "sources": [
-          {
-            "url": "https://www.kankokeizai.com/2611201000kks-2-2-2-2-2-2/",
-            "label": "kankokeizai.com"
-          }
-        ],
-        "companies": false
-      },
-      {
-        "id": "news-64eb4beb",
-        "date": "2026-12-14",
-        "dateLabel": "12/14（月）",
-        "weekday": "月",
-        "feed": "industry",
-        "feedLabel": "トラシー",
-        "category": "🏨 ホテル",
-        "categoryLabel": "🏨 ホテル",
-        "theme": "openings",
-        "themeLabel": "新規開業ホテル",
-        "highlight": false,
-        "headline": "fav hospitality group、「edit x seven 淡路島」を2027年4月開業",
-        "body": "fav hospitality groupは、「edit x seven 淡路島」を2027年4月に開業する。 客室は14タイプ、全59室。6階以上の客室には、オーシャンビューの客室、最上階には250平方メートルを超える",
-        "note": "",
-        "noteLabel": "",
-        "sources": [
-          {
-            "url": "https://www.traicy.com/posts/20261214386062/",
-            "label": "traicy.com"
-          }
-        ],
-        "companies": false
-      },
-      {
-        "id": "news-9f1fcb6e",
-        "date": "2026-12-14",
-        "dateLabel": "12/14（月）",
-        "weekday": "月",
-        "feed": "ota",
-        "feedLabel": "Skift",
-        "category": "🌐 海外OTA",
-        "categoryLabel": "🌐 海外OTA",
-        "theme": "overseas",
-        "themeLabel": "海外OTA",
-        "highlight": false,
-        "headline": "Why Indonesians Are Searching for Thailand but Not Booking",
-        "body": "More Indonesians than ever are searching for Thailand, but a weaker rupiah and patchy halal options are keeping them from booking. Thailand has made Indonesia a priority market. To win it, it needs to match the Muslim-friendly basics that Malaysia already offers.",
-        "note": "",
-        "noteLabel": "",
-        "sources": [
-          {
-            "url": "https://skift.com/2026/12/13/why-indonesians-are-searching-for-thailand-but-not-booking/",
-            "label": "skift.com"
-          }
-        ],
-        "companies": true
-      },
-      {
-        "id": "news-a752481f",
-        "date": "2026-12-14",
-        "dateLabel": "12/14（月）",
-        "weekday": "月",
-        "feed": "ota",
-        "feedLabel": "Skift",
-        "category": "✈️ 国際線",
-        "categoryLabel": "✈️ 国際線",
-        "theme": "flights",
-        "themeLabel": "新規フライト情報",
-        "highlight": false,
-        "headline": "Nearly 300 Cancellations Show India’s Biggest Airline Is Only as Reliable as Its Cloud",
-        "body": "IndiGo carries more than 60% of India's domestic air traffic, so a cloud failure two steps down its technology chain became a national travel problem. Days after the regulator told airlines to keep backup systems ready, IndiGo still had to cancel nearly 300 flights.",
-        "note": "",
-        "noteLabel": "",
-        "sources": [
-          {
-            "url": "https://skift.com/2026/12/14/nearly-300-cancellations-show-indias-biggest-airline-is-only-as-reliable-as-its-cloud/",
-            "label": "skift.com"
-          }
-        ],
-        "companies": false
-      },
-      {
-        "id": "news-71a253ff",
-        "date": "2026-12-14",
-        "dateLabel": "12/14（月）",
-        "weekday": "月",
-        "feed": "ota",
-        "feedLabel": "Skift",
-        "category": "🌐 海外OTA",
-        "categoryLabel": "🌐 海外OTA",
-        "theme": "overseas",
-        "themeLabel": "海外OTA",
-        "highlight": false,
-        "headline": "Marriott Bids on Prism’s IPO, Its Latest Move in India and Hotel Tech",
-        "body": "The investment is still relatively small in the context of Marriott’s global business. But the significance is more about the type of company Marriott has chosen to back.",
-        "note": "",
-        "noteLabel": "",
-        "sources": [
-          {
-            "url": "https://skift.com/2026/12/13/marriott-bids-on-prisms-ipo-its-latest-move-in-india-and-hotel-tech/",
-            "label": "skift.com"
-          }
-        ],
-        "companies": true
-      },
-      {
-        "id": "news-1bd3de13",
-        "date": "2026-12-14",
-        "dateLabel": "12/14（月）",
-        "weekday": "月",
+        "id": "news-008bb4d3",
+        "date": "2026-12-15",
+        "dateLabel": "12/15（火）",
+        "weekday": "火",
         "feed": "industry",
         "feedLabel": "スカイバジェット",
         "category": "✈️ 国際線",
@@ -2105,47 +1793,47 @@
         "theme": "flights",
         "themeLabel": "新規フライト情報",
         "highlight": false,
-        "headline": "KLMオランダ航空、日本就航75周年で記念式典を開催 運賃10％割引クーポンも配布",
+        "headline": "中国国際航空、2027年1月〜3月の日本路線で機材大型化へ 東京・関西路線にA330を投入し提供座席数を増加",
         "body": "",
         "note": "",
         "noteLabel": "",
         "sources": [
           {
-            "url": "https://sky-budget.com/2026/12/14/klm-royal-dutch-airlines-holds-commemorative-ceremony-marking-75-years-of-service-to-japan/",
+            "url": "https://sky-budget.com/2026/12/15/air-china-to-deploy-larger-aircraft-on-japan-routes-from-january-march-2027/",
             "label": "sky-budget.com"
           }
         ],
         "companies": false
       },
       {
-        "id": "news-a20e99ce",
-        "date": "2026-12-14",
-        "dateLabel": "12/14（月）",
-        "weekday": "月",
+        "id": "news-0b911867",
+        "date": "2026-12-15",
+        "dateLabel": "12/15（火）",
+        "weekday": "火",
         "feed": "industry",
-        "feedLabel": "観光経済新聞",
-        "category": "旅行業界",
-        "categoryLabel": "旅行業界",
-        "theme": "domestic",
-        "themeLabel": "旅行業界",
+        "feedLabel": "トラシー",
+        "category": "🌐 海外OTA",
+        "categoryLabel": "🌐 海外OTA",
+        "theme": "overseas",
+        "themeLabel": "海外OTA",
         "highlight": false,
-        "headline": "2人の観光論文表彰 タップが26年度ユーザー会",
-        "body": "ホテル・旅館を中心とする総合エンジニアリングのタップ（東京都江東区）は11月30日、同社ホテルシステムのユーザーを主な対象者とした「2026年度タップユーザー会」を帝国ホテル東京で開いた。観光論文コンテスト「第19回タ",
+        "headline": "一休、「48時間セール」を開催中 12月17日正午まで",
+        "body": "一休は、ホテル・旅館予約サイト「一休.com」で、「48時間セール」を12月15日正午から17日正午まで開催している。 対象ホテルの2名1室の料金一例は、ホテルニューグランドが14,535円から、ザ ロイヤルパークホテル",
         "note": "",
         "noteLabel": "",
         "sources": [
           {
-            "url": "https://www.kankokeizai.com/2612141000kks/",
-            "label": "kankokeizai.com"
+            "url": "https://www.traicy.com/posts/20261215396513/",
+            "label": "traicy.com"
           }
         ],
-        "companies": false
+        "companies": true
       },
       {
-        "id": "news-51627d26",
-        "date": "2026-12-14",
-        "dateLabel": "12/14（月）",
-        "weekday": "月",
+        "id": "news-9684aea5",
+        "date": "2026-12-15",
+        "dateLabel": "12/15（火）",
+        "weekday": "火",
         "feed": "industry",
         "feedLabel": "スカイバジェット",
         "category": "✈️ 国際線",
@@ -2153,143 +1841,215 @@
         "theme": "flights",
         "themeLabel": "新規フライト情報",
         "highlight": false,
-        "headline": "2027年に日本に乗り入れ予定のサン・フーコック航空、777-9を最大20機発注 ベトナム初の777Xカスタマーに",
+        "headline": "デルタ航空の2027年3月再開の東京/成田～シアトル線、10月末以降のスケジュールが予約システムから削除される",
         "body": "",
         "note": "",
         "noteLabel": "",
         "sources": [
           {
-            "url": "https://sky-budget.com/2026/12/14/sun-phu-quoc-airlines-orders-up-to-20-777-9s/",
+            "url": "https://sky-budget.com/2026/12/15/delta-airlines-ner-sea-news/",
             "label": "sky-budget.com"
           }
         ],
         "companies": false
       },
       {
-        "id": "news-cf6276e3",
-        "date": "2026-12-13",
-        "dateLabel": "12/13（日）",
-        "weekday": "日",
+        "id": "news-e9a235e0",
+        "date": "2026-12-15",
+        "dateLabel": "12/15（火）",
+        "weekday": "火",
+        "feed": "industry",
+        "feedLabel": "Aviation Wire",
+        "category": "✈️ 国際線",
+        "categoryLabel": "✈️ 国際線",
+        "theme": "flights",
+        "themeLabel": "新規フライト情報",
+        "highlight": false,
+        "headline": "ジェイエア、4日間75.9万円の航空体験 30周年記念、実機使い8人限定",
+        "body": "日本航空（JAL/JL、9201）グループで伊丹空港を拠点とするジェイエア（JAR/XM）は、エンブラエル機の実機を使った4日間の体験プログラムを2027年2月に開催する。創立30周年の記念企画で、コックピット内でのエ",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://www.aviationwire.jp/archives/356494",
+            "label": "aviationwire.jp"
+          }
+        ],
+        "companies": false
+      },
+      {
+        "id": "news-5fae703e",
+        "date": "2026-12-15",
+        "dateLabel": "12/15（火）",
+        "weekday": "火",
+        "feed": "industry",
+        "feedLabel": "スカイバジェット",
+        "category": "✈️ 国際線",
+        "categoryLabel": "✈️ 国際線",
+        "theme": "flights",
+        "themeLabel": "新規フライト情報",
+        "highlight": false,
+        "headline": "オーストリア航空、史上初の欧州～豪州ノンストップ便を就航へ ウィーン～パース線、最長16時間20分の超長距離フライト",
+        "body": "",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://sky-budget.com/2026/12/15/austrian-airlines-launch-vie-per/",
+            "label": "sky-budget.com"
+          }
+        ],
+        "companies": false
+      },
+      {
+        "id": "news-4cfb13a0",
+        "date": "2026-12-15",
+        "dateLabel": "12/15（火）",
+        "weekday": "火",
         "feed": "industry",
         "feedLabel": "トラシー",
+        "category": "✈️ 国際線",
+        "categoryLabel": "✈️ 国際線",
+        "theme": "flights",
+        "themeLabel": "新規フライト情報",
+        "highlight": false,
+        "headline": "オーストリア航空、ウィーン〜パース線を開設へ ヨーロッパ初の豪州直行便",
+        "body": "オーストリア航空は、ウィーン〜パース線を2027年12月2日に開設すると発表した。 ウィーン発が月・木・土曜、パース発が火・金・日曜の週3往復を運航する。機材はボーイング787-9型機を使用する。所要時間はウィーン発が1",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://www.traicy.com/posts/20261215396509/",
+            "label": "traicy.com"
+          }
+        ],
+        "companies": false
+      },
+      {
+        "id": "news-30834e9f",
+        "date": "2026-12-15",
+        "dateLabel": "12/15（火）",
+        "weekday": "火",
+        "feed": "industry",
+        "feedLabel": "観光経済新聞",
         "category": "旅行業界",
         "categoryLabel": "旅行業界",
         "theme": "domestic",
         "themeLabel": "旅行業界",
         "highlight": false,
-        "headline": "特急「成田エクスプレス」、成田空港発全列車を新宿駅行きに 2027年3月13日ダイヤ改正",
-        "body": "JR東日本は、2027年3月13日に実施するダイヤ改正で、特急「成田エクスプレス」を増発する。 「成田エクスプレス42号」を、東京〜新宿駅間で増発する。12両編成で運転し、東京駅で列車の切り離しを行い、大船駅行きと新宿駅",
+        "headline": "はとバス、観光バス運転士の採用サイトを全面刷新 座談会や育休中ママ運転士の声、研修動画で働く姿を「見える化」",
+        "body": "はとバスは12月8日、観光バス運転士の採用サイトを全面リニューアルした。運転士座談会や女性運転士インタビュー、社内制度の紹介などを新たに拡充し、「運転士として働くイメージの『見える化』」を推進する。採用強化につなげる狙",
         "note": "",
         "noteLabel": "",
         "sources": [
           {
-            "url": "https://www.traicy.com/posts/20261213396083/",
-            "label": "traicy.com"
+            "url": "https://www.kankokeizai.com/2612152000kks/",
+            "label": "kankokeizai.com"
           }
         ],
         "companies": false
       },
       {
-        "id": "news-56e81f45",
-        "date": "2026-12-13",
-        "dateLabel": "12/13（日）",
-        "weekday": "日",
+        "id": "news-0967cab6",
+        "date": "2026-12-15",
+        "dateLabel": "12/15（火）",
+        "weekday": "火",
         "feed": "industry",
-        "feedLabel": "トラシー",
-        "category": "✈️ 国際線",
-        "categoryLabel": "✈️ 国際線",
-        "theme": "flights",
-        "themeLabel": "新規フライト情報",
-        "highlight": false,
-        "headline": "中国東方航空、上海/浦東〜オークランド〜サンティアゴ線の開設を準備 南米2都市体制へ",
-        "body": "中国東方航空とオークランド空港は、「南向通道多方共建機制（サウスバウンド回廊の共同構築メカニズム）」を共同発表した。 上海/浦東〜オークランド〜ブエノスアイレス線の就航1周年に合わせたもので、中国、ニュージーランド、南米",
-        "note": "",
-        "noteLabel": "",
-        "sources": [
-          {
-            "url": "https://www.traicy.com/posts/20261213396345/",
-            "label": "traicy.com"
-          }
-        ],
-        "companies": false
-      },
-      {
-        "id": "news-7d12c3b2",
-        "date": "2026-12-13",
-        "dateLabel": "12/13（日）",
-        "weekday": "日",
-        "feed": "industry",
-        "feedLabel": "トラシー",
-        "category": "✈️ 国際線",
-        "categoryLabel": "✈️ 国際線",
-        "theme": "flights",
-        "themeLabel": "新規フライト情報",
-        "highlight": false,
-        "headline": "キャセイパシフィック航空、機内誌「Cathay」冊子版を終了",
-        "body": "キャセイパシフィック航空は、機内誌「Cathay」の冊子版を、2027年1月1日をもって終了する。 旅行やライフスタイル、グルメ、香港の情報が掲載された機内誌で、1973年2月から発行をしていた「ディスカバリー」がコロナ",
-        "note": "",
-        "noteLabel": "",
-        "sources": [
-          {
-            "url": "https://www.traicy.com/posts/20261213389504/",
-            "label": "traicy.com"
-          }
-        ],
-        "companies": false
-      },
-      {
-        "id": "news-be843e85",
-        "date": "2026-12-13",
-        "dateLabel": "12/13（日）",
-        "weekday": "日",
-        "feed": "industry",
-        "feedLabel": "トラシー",
-        "category": "✈️ 国際線",
-        "categoryLabel": "✈️ 国際線",
-        "theme": "flights",
-        "themeLabel": "新規フライト情報",
-        "highlight": false,
-        "headline": "アエロメヒコ航空、ボーイング787型機を全面改修へ 2029年から31年に",
-        "body": "アエロメヒコ航空は、ボーイング787型機の全面改修を実施する。2029年から2031年にかけて実施し、プレミアムクラスの座席数を最大70％拡大する。 デザインは現代のメキシコ建築に着想を得たもので、従来の青を基調としたカ",
-        "note": "",
-        "noteLabel": "",
-        "sources": [
-          {
-            "url": "https://www.traicy.com/posts/20261213396355/",
-            "label": "traicy.com"
-          }
-        ],
-        "companies": false
-      },
-      {
-        "id": "news-cfe49df0",
-        "date": "2026-12-13",
-        "dateLabel": "12/13（日）",
-        "weekday": "日",
-        "feed": "industry",
-        "feedLabel": "トラシー",
+        "feedLabel": "観光経済新聞",
         "category": "旅行業界",
         "categoryLabel": "旅行業界",
         "theme": "domestic",
         "themeLabel": "旅行業界",
         "highlight": false,
-        "headline": "ANA、国内貨物サービスも一時停止 不正アクセス検知で全空港の受託を停止",
-        "body": "全日本空輸（ANA）は12月13日、システム不具合の調査の結果、一部システムで不正アクセスの試みが確認されたことを受け、顧客情報の保護を最優先とする予防的措置として、国内貨物システムの利用を一時停止していると発表した。",
+        "headline": "【観光立国・その夢と現実 81】小説「明治の気骨」第2巻（4） 小原健史",
+        "body": "嘉登次は嬉野の和多屋別荘に戻ると、そのことを健史にすぐに伝えようと会長室に呼んだ。 「会長、お帰りなさい」「健史、大事な話がある。実はな、議長室でいろんな人物と話をするが、中東情勢の悪化で石油や関連の商品資材が高騰す",
         "note": "",
         "noteLabel": "",
         "sources": [
           {
-            "url": "https://www.traicy.com/posts/20261213396334/",
-            "label": "traicy.com"
+            "url": "https://www.kankokeizai.com/2612151700kks/",
+            "label": "kankokeizai.com"
           }
         ],
         "companies": false
       },
       {
-        "id": "news-b0810ff8",
-        "date": "2026-12-11",
-        "dateLabel": "12/11（金）",
-        "weekday": "金",
+        "id": "news-d063c7f1",
+        "date": "2026-12-15",
+        "dateLabel": "12/15（火）",
+        "weekday": "火",
+        "feed": "industry",
+        "feedLabel": "観光経済新聞",
+        "category": "旅行業界",
+        "categoryLabel": "旅行業界",
+        "theme": "domestic",
+        "themeLabel": "旅行業界",
+        "highlight": false,
+        "headline": "【私の視点 観光羅針盤 550】人への投資の重要性 石森秀三",
+        "body": "高市早苗首相は2025年10月の所信表明演説で「世界の真ん中で咲き誇る日本外交を取り戻す」と高らかに宣言した。されど今年11月に中国で開催されたＡＰＥＣ（アジア太平洋経済協力）首脳会議では中国による冷遇、高市首相に個別",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://www.kankokeizai.com/2612151200kks/",
+            "label": "kankokeizai.com"
+          }
+        ],
+        "companies": false
+      },
+      {
+        "id": "news-69d71671",
+        "date": "2026-12-15",
+        "dateLabel": "12/15（火）",
+        "weekday": "火",
+        "feed": "industry",
+        "feedLabel": "観光経済新聞",
+        "category": "旅行業界",
+        "categoryLabel": "旅行業界",
+        "theme": "domestic",
+        "themeLabel": "旅行業界",
+        "highlight": false,
+        "headline": "【4/15 無料オンラインセミナー】外国人宿泊客が急に体調を崩したら～ ホテル・旅館の初動と医療連携 東 貴大氏（一般社団法人JIC 理事長・医師）ション株式会社 代表取締役社長）",
+        "body": "【第69回】 2027年4月15日（木）13：00～14：00 講師：東 貴大氏（一般社団法人JIC 理事長・医師） 講演名：外国人宿泊客が急に体調を崩したら～ ホテル・旅館の初動と医療連携 【セミナーの概要】 外国人の",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://www.kankokeizai.com/2612151100kks/",
+            "label": "kankokeizai.com"
+          }
+        ],
+        "companies": false
+      },
+      {
+        "id": "news-745a2e1e",
+        "date": "2026-12-15",
+        "dateLabel": "12/15（火）",
+        "weekday": "火",
+        "feed": "industry",
+        "feedLabel": "観光経済新聞",
+        "category": "✈️ 国際線",
+        "categoryLabel": "✈️ 国際線",
+        "theme": "flights",
+        "themeLabel": "新規フライト情報",
+        "highlight": false,
+        "headline": "「私の街から、世界のどこへでも。」HISと大韓航空が協業協定、日本19空港から世界103都市へ",
+        "body": "HISと大韓航空は12月10日、日本発韓国行きおよびソウル(仁川)を経由するグローバル路線の利用促進に向けた業務協力に関する覚書を締結した。「最寄りの地方空港から仁川国際空港を経由して世界へ行く」という渡航スタイルの定",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://www.kankokeizai.com/2612151800kks/",
+            "label": "kankokeizai.com"
+          }
+        ],
+        "companies": false
+      },
+      {
+        "id": "news-47ea0113",
+        "date": "2026-12-15",
+        "dateLabel": "12/15（火）",
+        "weekday": "火",
         "feed": "ota",
         "feedLabel": "Skift",
         "category": "🌐 海外OTA",
@@ -2297,23 +2057,47 @@
         "theme": "overseas",
         "themeLabel": "海外OTA",
         "highlight": false,
-        "headline": "UAE Hotels Are Trading Rate for Occupancy as Europe Stays Away",
-        "body": "Operators say occupancy has held since May on domestic and Gulf demand. Rates have not, and a Houthi strike on Riyadh’s Kingdom Tower gives European travelers another reason to stay away.",
+        "headline": "The Gulf’s Tourism Ambitions Will Turn Closer to Home",
+        "body": "After years of courting Western travelers, Gulf destinations will redirect their tourism marketing dollars to attract the tourist next door.",
         "note": "",
         "noteLabel": "",
         "sources": [
           {
-            "url": "https://skift.com/2026/12/11/uae-hotels-are-trading-rate-for-occupancy-as-europe-stays-away/",
+            "url": "https://skift.com/2026/12/14/the-gulfs-tourism-ambitions-will-turn-closer-to-home/",
             "label": "skift.com"
           }
         ],
         "companies": true
       },
       {
-        "id": "news-5fa5467f",
-        "date": "2026-12-11",
-        "dateLabel": "12/11（金）",
-        "weekday": "金",
+        "id": "news-6fe19d6b",
+        "date": "2026-12-15",
+        "dateLabel": "12/15（火）",
+        "weekday": "火",
+        "feed": "ota",
+        "feedLabel": "Skift",
+        "category": "✈️ 国際線",
+        "categoryLabel": "✈️ 国際線",
+        "theme": "flights",
+        "themeLabel": "新規フライト情報",
+        "highlight": false,
+        "headline": "Ryanair Quits Europe’s Biggest Airline Lobby as Rivalries Boil Over",
+        "body": "For more than a decade, Europe’s biggest airlines managed to put aside their commercial rivalries to speak with one voice in Brussels. Ryanair’s departure exposes the limits of that curious experiment.",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://skift.com/2026/12/15/ryanair-quits-europes-biggest-airline-lobby-as-rivalries-boil-over/",
+            "label": "skift.com"
+          }
+        ],
+        "companies": false
+      },
+      {
+        "id": "news-68aa4c89",
+        "date": "2026-12-15",
+        "dateLabel": "12/15（火）",
+        "weekday": "火",
         "feed": "ota",
         "feedLabel": "Skift",
         "category": "🌐 海外OTA",
@@ -2321,17 +2105,233 @@
         "theme": "overseas",
         "themeLabel": "海外OTA",
         "highlight": false,
-        "headline": "Measuring the Impact of Third-Party Media on AI Hotel Recommendations",
-        "body": "A new hotel case study shows how targeted third-party media coverage can coincide with gains in AI recommendations and competitive share, offering early lessons for commercial leaders navigating an increasingly fragmented discovery landscape.",
+        "headline": "Prism’s IPO Draws a Bid Tied to Motel 6’s Biggest Franchisee",
+        "body": "Investors linked to the parent of Motel 6’s largest US franchise partner have joined Marriott International in bidding for shares in the IPO of Prism, Oyo’s parent company, a person familiar with the matter told Skift. The bid came through Vikasa India EIF I Fund, a Mauritius-based foreign portfolio investor, the sourc…",
         "note": "",
         "noteLabel": "",
         "sources": [
           {
-            "url": "https://skift.com/2026/12/11/third-party-media-ai-hotel-recommendations/",
+            "url": "https://skift.com/2026/12/15/prisms-ipo-draws-a-bid-tied-to-motel-6s-biggest-franchisee/",
             "label": "skift.com"
           }
         ],
         "companies": true
+      },
+      {
+        "id": "news-85892b42",
+        "date": "2026-12-15",
+        "dateLabel": "12/15（火）",
+        "weekday": "火",
+        "feed": "industry",
+        "feedLabel": "Aviation Wire",
+        "category": "✈️ 国際線",
+        "categoryLabel": "✈️ 国際線",
+        "theme": "flights",
+        "themeLabel": "新規フライト情報",
+        "highlight": false,
+        "headline": "My Freighter、777-8Fを5機購入へ ウズベキスタン貨物航空会社",
+        "body": "ボーイングは現地時間12月13日、ウズベキスタンの貨物航空会社My Freighter（マイ・フレイター、MFX/C6）が次世代大型機777Xの貨物型777-8Fを5機購入する意向を表明したと発表した。777-8Fで既",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://www.aviationwire.jp/archives/356472",
+            "label": "aviationwire.jp"
+          }
+        ],
+        "companies": false
+      },
+      {
+        "id": "news-1da1a1ad",
+        "date": "2026-12-15",
+        "dateLabel": "12/15（火）",
+        "weekday": "火",
+        "feed": "industry",
+        "feedLabel": "トラシー",
+        "category": "✈️ 国際線",
+        "categoryLabel": "✈️ 国際線",
+        "theme": "flights",
+        "themeLabel": "新規フライト情報",
+        "highlight": false,
+        "headline": "JAL、国内線航空券の購入期限を一律24時間以内に変更 来年3月17日予約分から",
+        "body": "日本航空（JAL）は、国内線航空券の予約後の購入期限を変更する。2027年3月17日以降の予約分から、予約する日時にかかわらず一律で予約後24時間以内となる。 現行は予約のタイミングに応じて購入期限が異なり、出発120時",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://www.traicy.com/posts/20261215396496/",
+            "label": "traicy.com"
+          }
+        ],
+        "companies": false
+      },
+      {
+        "id": "news-a23c9d4b",
+        "date": "2026-12-15",
+        "dateLabel": "12/15（火）",
+        "weekday": "火",
+        "feed": "ota",
+        "feedLabel": "Skift",
+        "category": "🌐 海外OTA",
+        "categoryLabel": "🌐 海外OTA",
+        "theme": "overseas",
+        "themeLabel": "海外OTA",
+        "highlight": false,
+        "headline": "Ixigo to Acquire Yatra in $150 Million Deal, Betting On Corporate Travel and AI",
+        "body": "Ixigo is acquiring corporate relationships and hotel supply it would have taken years to build on its own.",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://skift.com/2026/12/14/ixigo-to-buy-control-of-yatra-in-bid-for-indias-corporate-travel-market/",
+            "label": "skift.com"
+          }
+        ],
+        "companies": true
+      },
+      {
+        "id": "news-50678a9a",
+        "date": "2026-12-15",
+        "dateLabel": "12/15（火）",
+        "weekday": "火",
+        "feed": "ota",
+        "feedLabel": "Skift",
+        "category": "🌐 海外OTA",
+        "categoryLabel": "🌐 海外OTA",
+        "theme": "overseas",
+        "themeLabel": "海外OTA",
+        "highlight": false,
+        "headline": "Instinct Adds Booking.com and Expedia So Users Can Book Hotels by Text",
+        "body": "The two OTA rivals now have a direct line to hotel bookings inside Silicon Valley’s AI darling Instinct. The agentic assistant now not only books, even from group texts, but can do some servicing too.",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://skift.com/2026/12/14/instinct-adds-booking-com-and-expedia-so-users-can-book-hotels-by-text/",
+            "label": "skift.com"
+          }
+        ],
+        "companies": true
+      },
+      {
+        "id": "news-60bc7d6c",
+        "date": "2026-12-15",
+        "dateLabel": "12/15（火）",
+        "weekday": "火",
+        "feed": "ota",
+        "feedLabel": "Skift",
+        "category": "🌐 海外OTA",
+        "categoryLabel": "🌐 海外OTA",
+        "theme": "overseas",
+        "themeLabel": "海外OTA",
+        "highlight": false,
+        "headline": "Hotel Owners Are Coming for the Money",
+        "body": "The asset-light revolution made hotel brands a Wall Street darling. In 2027, the people who own the assets will demand more of the rewards.",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://skift.com/2026/12/14/hotel-owners-are-coming-for-the-money/",
+            "label": "skift.com"
+          }
+        ],
+        "companies": true
+      },
+      {
+        "id": "news-4b9e3968",
+        "date": "2026-12-15",
+        "dateLabel": "12/15（火）",
+        "weekday": "火",
+        "feed": "ota",
+        "feedLabel": "Skift",
+        "category": "✈️ 国際線",
+        "categoryLabel": "✈️ 国際線",
+        "theme": "flights",
+        "themeLabel": "新規フライト情報",
+        "highlight": false,
+        "headline": "Flyr Seeks Buyer After $500 Million Airline Tech Bet: Scoop",
+        "body": "Flyr helped pioneer a new generation of airline retailing tech with a $500 million-plus challenge to Amadeus and Sabre, but collided with Riyadh Air’s delays, regional war and AI-driven valuation concerns.",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://skift.com/2026/12/15/flyr-seeks-buyer-after-500-million-airline-tech-bet-scoop/",
+            "label": "skift.com"
+          }
+        ],
+        "companies": false
+      },
+      {
+        "id": "news-8d6a69ea",
+        "date": "2026-12-15",
+        "dateLabel": "12/15（火）",
+        "weekday": "火",
+        "feed": "industry",
+        "feedLabel": "スカイバジェット",
+        "category": "✈️ 国際線",
+        "categoryLabel": "✈️ 国際線",
+        "theme": "flights",
+        "themeLabel": "新規フライト情報",
+        "highlight": false,
+        "headline": "ANA加盟のスターアライアンス、「ワールド・リーディング・エアライン・アライアンス」を7年連続受賞",
+        "body": "",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://sky-budget.com/2026/12/15/named-worlds-leading-airline-alliance-for-the-7th-consecutive-year/",
+            "label": "sky-budget.com"
+          }
+        ],
+        "companies": false
+      },
+      {
+        "id": "news-df713be7",
+        "date": "2026-12-15",
+        "dateLabel": "12/15（火）",
+        "weekday": "火",
+        "feed": "industry",
+        "feedLabel": "Aviation Wire",
+        "category": "✈️ 国際線",
+        "categoryLabel": "✈️ 国際線",
+        "theme": "flights",
+        "themeLabel": "新規フライト情報",
+        "highlight": false,
+        "headline": "ANA・JALとの関係も転機 日本路線19空港に 特集・大韓航空とアシアナ6年越し統合",
+        "body": "大韓航空（KAL/KE）がアシアナ航空（AAR/OZ）を吸収合併した「統合大韓航空」が、現地時間12月17日に発足する。2020年11月に始まった韓国大手2社による買収・統合計画が約6年を経て最終段階に入り、旅客路線網",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://www.aviationwire.jp/archives/356504",
+            "label": "aviationwire.jp"
+          }
+        ],
+        "companies": false
+      },
+      {
+        "id": "news-114b1f8e",
+        "date": "2026-12-15",
+        "dateLabel": "12/15（火）",
+        "weekday": "火",
+        "feed": "industry",
+        "feedLabel": "観光経済新聞",
+        "category": "旅行業界",
+        "categoryLabel": "旅行業界",
+        "theme": "domestic",
+        "themeLabel": "旅行業界",
+        "highlight": false,
+        "headline": "9月の主要旅行業43社・グ実績、総取扱額は5％増の3819億円 国内は4ヵ月連続減",
+        "body": "観光庁がこのほど発表した主要旅行業43社・グループの今年9月の旅行取り扱い状況（速報）は、前年同月比5.0％増の3818億6121万円。海外と外国人が好調な一方、国内は4カ月連続で前年を下回った。 国内は、前年同月比",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://www.kankokeizai.com/2612151900kks/",
+            "label": "kankokeizai.com"
+          }
+        ],
+        "companies": false
       }
     ]
   }
