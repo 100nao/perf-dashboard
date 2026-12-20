@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "window": {
     "start": "2026-12-01",
     "end": "2027-11-30"
   },
   "warnings": [],
   "events": {
-    "updated": "2026-12-19",
+    "updated": "2026-12-20",
     "note": "ドームの公演・試合と、日本および主な訪日市場の連休です。",
     "items": [
       {
@@ -1632,7 +1632,7 @@
     ]
   },
   "news": {
-    "updated": "2026-12-19",
+    "updated": "2026-12-20",
     "note": "旅行・航空・OTAの公開RSSです。手書きの実務メモはありません。",
     "filters": [
       {
@@ -1649,6 +1649,126 @@
       }
     ],
     "items": [
+      {
+        "id": "news-cf5f6d4a",
+        "date": "2026-12-20",
+        "dateLabel": "12/20（日）",
+        "weekday": "日",
+        "feed": "industry",
+        "feedLabel": "観光経済新聞",
+        "category": "旅行業界",
+        "categoryLabel": "旅行業界",
+        "theme": "domestic",
+        "themeLabel": "旅行業界",
+        "highlight": false,
+        "headline": "梅田のホテルで廃棄材活用講座 大阪芸大と連携",
+        "body": "グランビスタ ホテル＆リゾートが運営するホテルインターゲート大阪 梅田（大阪市、岡部宏次支配人）は14～18日、大阪芸術大学との産学連携プロジェクトの一環で、廃棄素材を活用したワークショップ「もったいないやんアートウィ",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://www.kankokeizai.com/2612200730kks/",
+            "label": "kankokeizai.com"
+          }
+        ],
+        "companies": false
+      },
+      {
+        "id": "news-d9285ef0",
+        "date": "2026-12-20",
+        "dateLabel": "12/20（日）",
+        "weekday": "日",
+        "feed": "industry",
+        "feedLabel": "スカイバジェット",
+        "category": "✈️ 国際線",
+        "categoryLabel": "✈️ 国際線",
+        "theme": "flights",
+        "themeLabel": "新規フライト情報",
+        "highlight": false,
+        "headline": "エミレーツ航空、2027年の運航計画からボーイング777Xを除外 GE9Xエンジンの問題で受領時期が不透明に",
+        "body": "",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://sky-budget.com/2026/12/20/emirates-excludes-boeing-777x-from-its-2027-flight-schedule/",
+            "label": "sky-budget.com"
+          }
+        ],
+        "companies": false
+      },
+      {
+        "id": "news-0a216d86",
+        "date": "2026-12-20",
+        "dateLabel": "12/20（日）",
+        "weekday": "日",
+        "feed": "industry",
+        "feedLabel": "観光経済新聞",
+        "category": "旅行業界",
+        "categoryLabel": "旅行業界",
+        "theme": "domestic",
+        "themeLabel": "旅行業界",
+        "highlight": false,
+        "headline": "【当選者発表！】第40回「にっぽんの温泉100選」2026年度「人気温泉旅館ホテル250選」 協賛企業・団体賞品",
+        "body": "観光経済新聞社が主催する第40回「にっぽんの温泉100選」「2026年度人気温泉旅館ホテル250選」にご投票いただき、ありがとうございました。抽選の結果、次の方々に協賛企業・団体からの賞品が当たりました（敬称略）。 ※",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://www.kankokeizai.com/2612200630kks/",
+            "label": "kankokeizai.com"
+          }
+        ],
+        "companies": false
+      },
+      {
+        "id": "news-c0ca21d2",
+        "date": "2026-12-20",
+        "dateLabel": "12/20（日）",
+        "weekday": "日",
+        "feed": "industry",
+        "feedLabel": "観光経済新聞",
+        "category": "旅行業界",
+        "categoryLabel": "旅行業界",
+        "theme": "domestic",
+        "themeLabel": "旅行業界",
+        "highlight": false,
+        "headline": "【1/28 無料オンラインセミナー】投資物件を通じた 観光地活性の可能性～当ファンド事例を通じて～ 檜垣克己氏（地域創生ソリューション株式会社 代表取締役社長）",
+        "body": "【第65回】 2027年1月28日（木）13：00～14：00 講師：檜垣克己氏（地域創生ソリューション株式会社 代表取締役社長） 講演名：投資物件を通じた 観光地活性の可能性～当ファンド事例を通じて～ 【セミナーの概要",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://www.kankokeizai.com/2610071430kks-2-2-2-2-2-2-2-3-2-2-2-3-2-2-2-2-2-2/",
+            "label": "kankokeizai.com"
+          }
+        ],
+        "companies": false
+      },
+      {
+        "id": "news-d4007035",
+        "date": "2026-12-19",
+        "dateLabel": "12/19（土）",
+        "weekday": "土",
+        "feed": "industry",
+        "feedLabel": "トラシー",
+        "category": "旅行業界",
+        "categoryLabel": "旅行業界",
+        "theme": "domestic",
+        "themeLabel": "旅行業界",
+        "highlight": false,
+        "headline": "関西電力と三井住友銀行、リーガロイヤルホテル（大阪）を取得 建て替えや移転も選択肢に検討",
+        "body": "関西電力と三井住友銀行が設立した不動産ファンドは、ベントール・グリーンオーク・グループからリーガロイヤルホテル大阪 ヴィニェット コレクションの信託受益権などを取得した。 建物は地上30階・地下2階建てで、客室数は1,0",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://www.traicy.com/posts/20261219398116/",
+            "label": "traicy.com"
+          }
+        ],
+        "companies": false
+      },
       {
         "id": "news-e4d89577",
         "date": "2026-12-19",
@@ -1669,6 +1789,30 @@
           {
             "url": "https://sky-budget.com/2026/12/19/oka-hnl-news/",
             "label": "sky-budget.com"
+          }
+        ],
+        "companies": false
+      },
+      {
+        "id": "news-753684ad",
+        "date": "2026-12-19",
+        "dateLabel": "12/19（土）",
+        "weekday": "土",
+        "feed": "industry",
+        "feedLabel": "Aviation Wire",
+        "category": "✈️ 国際線",
+        "categoryLabel": "✈️ 国際線",
+        "theme": "flights",
+        "themeLabel": "新規フライト情報",
+        "highlight": false,
+        "headline": "本田航空機墜落、機体引き揚げ完了 ANAウイングス社員ら3人全員死亡",
+        "body": "本田航空は12月19日、愛媛県伊方町沖で墜落した同社の訓練機について、機体の引き揚げ作業が完了したと発表した。ANAホールディングス（ANAHD、9202）傘下のANAウイングス（AKX/EH）から出向していた機長とパ",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://www.aviationwire.jp/archives/356996",
+            "label": "aviationwire.jp"
           }
         ],
         "companies": false
@@ -1698,73 +1842,25 @@
         "companies": false
       },
       {
-        "id": "news-2a1c9dec",
+        "id": "news-be137045",
         "date": "2026-12-19",
         "dateLabel": "12/19（土）",
         "weekday": "土",
         "feed": "industry",
-        "feedLabel": "観光経済新聞",
+        "feedLabel": "トラシー",
         "category": "旅行業界",
         "categoryLabel": "旅行業界",
         "theme": "domestic",
         "themeLabel": "旅行業界",
         "highlight": false,
-        "headline": "新首席代表に陳鴻傑氏 中国駐東京観光代表処 東京都内の交流会で紹介",
-        "body": "中国駐東京観光代表処は1日、東京都内で日本の観光関係者らとの「中日観光交流会」を開いた。同処の首席代表が欧陽安氏から陳鴻傑氏に交代。会はその紹介を兼ねて行われ、両氏とも今後の両国関係について、交流のさらなる活性化を願う",
+        "headline": "京急、台北メトロ・桃園メトロとの友好協定締結記念列車を運行 台湾観光庁と連携し車内で観光PR",
+        "body": "京浜急行電鉄は、台北メトロ、桃園メトロとの友好協定締結を記念し、台湾観光庁と連携した記念列車を11月26日から運行している。 協定は、台湾の主要空港である台北・松山空港と桃園国際空港へのアクセスをそれぞれ担う台北メトロ、",
         "note": "",
         "noteLabel": "",
         "sources": [
           {
-            "url": "https://www.kankokeizai.com/2612190800kks/",
-            "label": "kankokeizai.com"
-          }
-        ],
-        "companies": false
-      },
-      {
-        "id": "news-686d82c2",
-        "date": "2026-12-19",
-        "dateLabel": "12/19（土）",
-        "weekday": "土",
-        "feed": "industry",
-        "feedLabel": "スカイバジェット",
-        "category": "✈️ 国際線",
-        "categoryLabel": "✈️ 国際線",
-        "theme": "flights",
-        "themeLabel": "新規フライト情報",
-        "highlight": false,
-        "headline": "広島空港、2027年4月1日より国内線PSFCを500円に改定・国際線は2,520円で新規導入 ターミナル改修で利便性向上へ",
-        "body": "",
-        "note": "",
-        "noteLabel": "",
-        "sources": [
-          {
-            "url": "https://sky-budget.com/2026/12/19/hiroshima-airport-news-4/",
-            "label": "sky-budget.com"
-          }
-        ],
-        "companies": false
-      },
-      {
-        "id": "news-b4a4f1ec",
-        "date": "2026-12-19",
-        "dateLabel": "12/19（土）",
-        "weekday": "土",
-        "feed": "industry",
-        "feedLabel": "観光経済新聞",
-        "category": "旅行業界",
-        "categoryLabel": "旅行業界",
-        "theme": "domestic",
-        "themeLabel": "旅行業界",
-        "highlight": false,
-        "headline": "大阪観光大ＸＲ技術 デジタルと人で案内 観光バス乗車体験会",
-        "body": "大阪観光大学（大阪府熊取町、山田良治学長）は11月20日、同府泉佐野市で、ＸＲ（クロスリアリティー）技術を活用した観光バスの乗車体験会を開いた。デジタル技術と人による案内を融合させた次世代の観光ガイド人材育成の一環。来",
-        "note": "",
-        "noteLabel": "",
-        "sources": [
-          {
-            "url": "https://www.kankokeizai.com/2612190730kks/",
-            "label": "kankokeizai.com"
+            "url": "https://www.traicy.com/posts/20261219398110/",
+            "label": "traicy.com"
           }
         ],
         "companies": false
@@ -1794,6 +1890,78 @@
         "companies": false
       },
       {
+        "id": "news-da348fd3",
+        "date": "2026-12-19",
+        "dateLabel": "12/19（土）",
+        "weekday": "土",
+        "feed": "industry",
+        "feedLabel": "トラシー",
+        "category": "✈️ 国際線",
+        "categoryLabel": "✈️ 国際線",
+        "theme": "flights",
+        "themeLabel": "新規フライト情報",
+        "highlight": false,
+        "headline": "ユナイテッド航空、大陸横断路線専用機「Coastliner」を1月7日就航 エコノミークラスにセルフサービスのスナックバー",
+        "body": "ユナイテッド航空は、米大陸横断路線向けに専用設計したエアバスA321型機「Coastliner」の運航を、2027年1月7日に開始する。 ニューヨーク/ニューアーク〜ロサンゼルス・サンフランシスコ線に投入する。1月上旬に",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://www.traicy.com/posts/20261219398063/",
+            "label": "traicy.com"
+          }
+        ],
+        "companies": false
+      },
+      {
+        "id": "news-e82b9116",
+        "date": "2026-12-19",
+        "dateLabel": "12/19（土）",
+        "weekday": "土",
+        "feed": "industry",
+        "feedLabel": "観光経済新聞",
+        "category": "旅行業界",
+        "categoryLabel": "旅行業界",
+        "theme": "domestic",
+        "themeLabel": "旅行業界",
+        "highlight": false,
+        "headline": "ホテル・旅館の仕入れ価格、94％が「前年比上昇」 「転嫁できず」2割に－日本公庫調査",
+        "body": "日本政策金融公庫がこのほど公表した生活衛生関係営業の価格動向に関するアンケート調査で、仕入れ価格が前年に比べて「上昇」と回答した企業割合がホテル・旅館で94.4％だった。仕入れ価格上昇分の販売価格への転嫁は、「一部転嫁",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://www.kankokeizai.com/2612191900kks/",
+            "label": "kankokeizai.com"
+          }
+        ],
+        "companies": false
+      },
+      {
+        "id": "news-d4006328",
+        "date": "2026-12-19",
+        "dateLabel": "12/19（土）",
+        "weekday": "土",
+        "feed": "industry",
+        "feedLabel": "スカイバジェット",
+        "category": "✈️ 国際線",
+        "categoryLabel": "✈️ 国際線",
+        "theme": "flights",
+        "themeLabel": "新規フライト情報",
+        "highlight": false,
+        "headline": "フィリピン航空、2027年3月28日に沖縄/那覇～マニラ線を開設することを正式発表",
+        "body": "",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://sky-budget.com/2026/12/19/pr-oka-mnl/",
+            "label": "sky-budget.com"
+          }
+        ],
+        "companies": false
+      },
+      {
         "id": "news-a02d79e4",
         "date": "2026-12-19",
         "dateLabel": "12/19（土）",
@@ -1818,145 +1986,97 @@
         "companies": false
       },
       {
-        "id": "news-3b73e4f8",
+        "id": "news-b2d5a68b",
+        "date": "2026-12-19",
+        "dateLabel": "12/19（土）",
+        "weekday": "土",
+        "feed": "industry",
+        "feedLabel": "トラシー",
+        "category": "旅行業界",
+        "categoryLabel": "旅行業界",
+        "theme": "domestic",
+        "themeLabel": "旅行業界",
+        "highlight": false,
+        "headline": "ジャパン・ホテル・リート投資法人、41PIECES Sapporoを取得 41億7,500万円で",
+        "body": "ジャパン・ホテル・リート投資法人は、41PIECES Sapporoの不動産信託受益権と付随する動産を取得すると発表した。 取得予定価格は41億7,500万円で、取得予定日は12月24日。取得先は芙蓉総合リース。借入金に",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://www.traicy.com/posts/20261219398081/",
+            "label": "traicy.com"
+          }
+        ],
+        "companies": false
+      },
+      {
+        "id": "news-dec2264a",
+        "date": "2026-12-19",
+        "dateLabel": "12/19（土）",
+        "weekday": "土",
+        "feed": "industry",
+        "feedLabel": "トラシー",
+        "category": "✈️ 国際線",
+        "categoryLabel": "✈️ 国際線",
+        "theme": "flights",
+        "themeLabel": "新規フライト情報",
+        "highlight": false,
+        "headline": "エアソウル、韓国観光公社とキャンペーン 大阪/関西〜ソウル/仁川線が2,000円割引",
+        "body": "エアソウルは、韓国観光公社と共同で「トッ、韓国～また、違う韓国へ～」キャンペーンを11月28日から12月24日まで実施している。 大阪/関西〜ソウル/仁川線の往復航空券を購入すると、先着500名に2,000円を割り引く。",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://www.traicy.com/posts/20261219398103/",
+            "label": "traicy.com"
+          }
+        ],
+        "companies": false
+      },
+      {
+        "id": "news-e8720fb2",
+        "date": "2026-12-19",
+        "dateLabel": "12/19（土）",
+        "weekday": "土",
+        "feed": "industry",
+        "feedLabel": "トラシー",
+        "category": "旅行業界",
+        "categoryLabel": "旅行業界",
+        "theme": "domestic",
+        "themeLabel": "旅行業界",
+        "highlight": false,
+        "headline": "ウェスティンホテル東京、ストロベリーデザートブッフェ開催",
+        "body": "ウェスティンホテル東京は、「ストロベリー デザートブッフェ」を12月28日から2027年4月30日までの平日限定で開催する。 約20種類の苺デザートを2か月ごとに内容を変更して提供する。2027年1・2月は4粒の苺を乗せ",
+        "note": "",
+        "noteLabel": "",
+        "sources": [
+          {
+            "url": "https://www.traicy.com/posts/20261219388632/",
+            "label": "traicy.com"
+          }
+        ],
+        "companies": false
+      },
+      {
+        "id": "news-71452c3f",
         "date": "2026-12-19",
         "dateLabel": "12/19（土）",
         "weekday": "土",
         "feed": "industry",
         "feedLabel": "観光経済新聞",
-        "category": "旅行業界",
-        "categoryLabel": "旅行業界",
-        "theme": "domestic",
-        "themeLabel": "旅行業界",
+        "category": "✈️ 国際線",
+        "categoryLabel": "✈️ 国際線",
+        "theme": "flights",
+        "themeLabel": "新規フライト情報",
         "highlight": false,
-        "headline": "【4/15 無料オンラインセミナー】外国人宿泊客が急に体調を崩したら～ ホテル・旅館の初動と医療連携 東 貴大氏（一般社団法人JIC 理事長・医師）ション株式会社 代表取締役社長）",
-        "body": "【第69回】 2027年4月15日（木）13：00～14：00 講師：東 貴大氏（一般社団法人JIC 理事長・医師） 講演名：外国人宿泊客が急に体調を崩したら～ ホテル・旅館の初動と医療連携 【セミナーの概要】 外国人の",
+        "headline": "「水素航空機は脱炭素化の最も有望な解決策の一つ」 エアバスと東芝、超電導モーター協業を拡大",
+        "body": "エアバスと東芝は12月7日、将来の水素航空機に向けた超電導電気推進技術の協業を拡大するため、覚書を締結したと発表した。2024年に始めた2メガワット級超電導モーターのコンセプト共同研究を、さらに発展させる合意だ。調印式",
         "note": "",
         "noteLabel": "",
         "sources": [
           {
-            "url": "https://www.kankokeizai.com/2612151100kks-2/",
+            "url": "https://www.kankokeizai.com/2612191800kks/",
             "label": "kankokeizai.com"
-          }
-        ],
-        "companies": false
-      },
-      {
-        "id": "news-ed697611",
-        "date": "2026-12-18",
-        "dateLabel": "12/18（金）",
-        "weekday": "金",
-        "feed": "industry",
-        "feedLabel": "トラシー",
-        "category": "✈️ 国際線",
-        "categoryLabel": "✈️ 国際線",
-        "theme": "flights",
-        "themeLabel": "新規フライト情報",
-        "highlight": false,
-        "headline": "関西国際空港、T1の国際線旅客サービス施設使用料を引き上げ 2027年4月から",
-        "body": "関西エアポートは、関西国際空港第1ターミナルの国際線旅客サービス施設使用料（PSFC）を、2027年4月1日発券・搭乗分から引き上げる。 出発が大人3,680円（現行3,310円）・小人1,840円（同1,660円）、乗",
-        "note": "",
-        "noteLabel": "",
-        "sources": [
-          {
-            "url": "https://www.traicy.com/posts/20261218397990/",
-            "label": "traicy.com"
-          }
-        ],
-        "companies": false
-      },
-      {
-        "id": "news-af4f6a4b",
-        "date": "2026-12-18",
-        "dateLabel": "12/18（金）",
-        "weekday": "金",
-        "feed": "industry",
-        "feedLabel": "スカイバジェット",
-        "category": "✈️ 国際線",
-        "categoryLabel": "✈️ 国際線",
-        "theme": "flights",
-        "themeLabel": "新規フライト情報",
-        "highlight": false,
-        "headline": "関西国際空港、2027年4月1日より第1ターミナル国際線の旅客サービス施設使用料（PSFC）を改定 大人は3,680円に",
-        "body": "",
-        "note": "",
-        "noteLabel": "",
-        "sources": [
-          {
-            "url": "https://sky-budget.com/2026/12/18/kansai-airport-news-48/",
-            "label": "sky-budget.com"
-          }
-        ],
-        "companies": false
-      },
-      {
-        "id": "news-068cbbae",
-        "date": "2026-12-18",
-        "dateLabel": "12/18（金）",
-        "weekday": "金",
-        "feed": "industry",
-        "feedLabel": "トラシー",
-        "category": "旅行業界",
-        "categoryLabel": "旅行業界",
-        "theme": "domestic",
-        "themeLabel": "旅行業界",
-        "highlight": false,
-        "headline": "星野リゾート・リート投資法人、ANAクラウンプラザホテル広島を売却へ DBJ共同ファンドへ",
-        "body": "星野リゾート・リート投資法人は、ANAクラウンプラザホテル広島を2027年6月にも売却する。 星野リゾートと日本政策投資銀行（DBJ）が組成したDBJ共同ファンドとの間で、基本合意書を締結した。DBJ共同ファンドからは、",
-        "note": "",
-        "noteLabel": "",
-        "sources": [
-          {
-            "url": "https://www.traicy.com/posts/20261218397910/",
-            "label": "traicy.com"
-          }
-        ],
-        "companies": false
-      },
-      {
-        "id": "news-ac21e3fd",
-        "date": "2026-12-18",
-        "dateLabel": "12/18（金）",
-        "weekday": "金",
-        "feed": "industry",
-        "feedLabel": "トラシー",
-        "category": "旅行業界",
-        "categoryLabel": "旅行業界",
-        "theme": "domestic",
-        "themeLabel": "旅行業界",
-        "highlight": false,
-        "headline": "新横浜プリンスホテル、富士山が見えなければ宿泊料金半額に 「富士山ビューラッキーステイ」プラン販売",
-        "body": "新横浜プリンスホテルは、宿泊プラン「富士山ビューラッキーステイ」を2027年1月5日から2月28日まで販売する。 35階以上の富士山ビュー客室に宿泊し、滞在中に客室から富士山が見えなかった場合は、チェックアウト時に眺望写",
-        "note": "",
-        "noteLabel": "",
-        "sources": [
-          {
-            "url": "https://www.traicy.com/posts/20261218396314/",
-            "label": "traicy.com"
-          }
-        ],
-        "companies": false
-      },
-      {
-        "id": "news-492cd6a3",
-        "date": "2026-12-18",
-        "dateLabel": "12/18（金）",
-        "weekday": "金",
-        "feed": "industry",
-        "feedLabel": "トラシー",
-        "category": "✈️ 国際線",
-        "categoryLabel": "✈️ 国際線",
-        "theme": "flights",
-        "themeLabel": "新規フライト情報",
-        "highlight": false,
-        "headline": "広島空港、旅客サービス施設使用料を改定・導入 2027年4月1日から",
-        "body": "広島国際空港は、広島空港の旅客サービス施設使用料を2027年4月1日から改定・導入する。 国内線では料金を引き上げるほか、国際線でも新たに導入する。国内線では2025年1月7日の導入以来、引き上げは約1年3か月ぶりとなる",
-        "note": "",
-        "noteLabel": "",
-        "sources": [
-          {
-            "url": "https://www.traicy.com/posts/20261218397920/",
-            "label": "traicy.com"
           }
         ],
         "companies": false
@@ -2005,150 +2125,6 @@
           {
             "url": "https://www.aviationwire.jp/archives/356931",
             "label": "aviationwire.jp"
-          }
-        ],
-        "companies": false
-      },
-      {
-        "id": "news-23e06843",
-        "date": "2026-12-18",
-        "dateLabel": "12/18（金）",
-        "weekday": "金",
-        "feed": "industry",
-        "feedLabel": "観光経済新聞",
-        "category": "🏨 ホテル",
-        "categoryLabel": "🏨 ホテル",
-        "theme": "openings",
-        "themeLabel": "新規開業ホテル",
-        "highlight": false,
-        "headline": "北国銀、金沢・武蔵ヶ辻支店をホテルに 28年春開業へ",
-        "body": "北国銀行は、金沢市内の武蔵ヶ辻支店をホテルやレストランを軸にリニューアルし、2028年春の開業を目指す。運営は外部企業に委託する。 同店は同行の前身、加能合同銀行の本店として1932年、建築家の村野藤吾氏の設計で建て",
-        "note": "",
-        "noteLabel": "",
-        "sources": [
-          {
-            "url": "https://www.kankokeizai.com/2612181500kks/",
-            "label": "kankokeizai.com"
-          }
-        ],
-        "companies": false
-      },
-      {
-        "id": "news-b5435302",
-        "date": "2026-12-18",
-        "dateLabel": "12/18（金）",
-        "weekday": "金",
-        "feed": "industry",
-        "feedLabel": "トラシー",
-        "category": "✈️ 国際線",
-        "categoryLabel": "✈️ 国際線",
-        "theme": "flights",
-        "themeLabel": "新規フライト情報",
-        "highlight": false,
-        "headline": "フィリピン航空、沖縄/那覇〜マニラ線を開設 2027年3月28日から週3往復",
-        "body": "フィリピン航空は、沖縄/那覇〜マニラ線を2027年3月28日に開設する。 水・金・日曜の週3往復を運航する。機材はエアバスA321型機を使用する。所要時間は沖縄/那覇発が2時間45分、マニラ発が2時間25分。 沖縄/那覇",
-        "note": "",
-        "noteLabel": "",
-        "sources": [
-          {
-            "url": "https://www.traicy.com/posts/20261218397891/",
-            "label": "traicy.com"
-          }
-        ],
-        "companies": false
-      },
-      {
-        "id": "news-f44aca21",
-        "date": "2026-12-18",
-        "dateLabel": "12/18（金）",
-        "weekday": "金",
-        "feed": "industry",
-        "feedLabel": "スカイバジェット",
-        "category": "✈️ 国際線",
-        "categoryLabel": "✈️ 国際線",
-        "theme": "flights",
-        "themeLabel": "新規フライト情報",
-        "highlight": false,
-        "headline": "サン・フーコック航空、東京/成田～ホーチミン線の開設日を2027年2月26日に決定 第2ターミナルに乗り入れへ",
-        "body": "",
-        "note": "",
-        "noteLabel": "",
-        "sources": [
-          {
-            "url": "https://sky-budget.com/2026/12/18/sun-phuquoc-airways%e3%80%80launch-nrt-sgn/",
-            "label": "sky-budget.com"
-          }
-        ],
-        "companies": false
-      },
-      {
-        "id": "news-b819a342",
-        "date": "2026-12-18",
-        "dateLabel": "12/18（金）",
-        "weekday": "金",
-        "feed": "industry",
-        "feedLabel": "トラシー",
-        "category": "✈️ 国際線",
-        "categoryLabel": "✈️ 国際線",
-        "theme": "flights",
-        "themeLabel": "新規フライト情報",
-        "highlight": false,
-        "headline": "エア・カナダ、札幌就航 冬期に週3往復",
-        "body": "エア・カナダは、札幌/千歳〜バンクーバー線を12月17日に開設した。 札幌/千歳発火・金・日曜、バンクーバー発月・木・土曜の週3往復を運航する。機材はボーイング787-9型機（ビジネスクラス30席、プレミアムエコノミー2",
-        "note": "",
-        "noteLabel": "",
-        "sources": [
-          {
-            "url": "https://www.traicy.com/posts/20261218398048/",
-            "label": "traicy.com"
-          }
-        ],
-        "companies": false
-      },
-      {
-        "id": "news-9e7e8e83",
-        "date": "2026-12-18",
-        "dateLabel": "12/18（金）",
-        "weekday": "金",
-        "feed": "industry",
-        "feedLabel": "観光経済新聞",
-        "category": "旅行業界",
-        "categoryLabel": "旅行業界",
-        "theme": "domestic",
-        "themeLabel": "旅行業界",
-        "highlight": false,
-        "headline": "【観光トレンド35】アートトリップ「日本で最も美しい村」 ジュリアーノ中西",
-        "body": "デザインの仕事をしている私にとって旅の決めては「そこに美しさがあるかどうか」。自然景観の美しさよりも「内面的に触発される何か」に出会えれば旅の満足度は上がることになる。 トリップ（1）「上流に住んでいる私たちは、下流",
-        "note": "",
-        "noteLabel": "",
-        "sources": [
-          {
-            "url": "https://www.kankokeizai.com/2612181700kks/",
-            "label": "kankokeizai.com"
-          }
-        ],
-        "companies": false
-      },
-      {
-        "id": "news-daa2ea09",
-        "date": "2026-12-18",
-        "dateLabel": "12/18（金）",
-        "weekday": "金",
-        "feed": "industry",
-        "feedLabel": "トラシー",
-        "category": "🏨 ホテル",
-        "categoryLabel": "🏨 ホテル",
-        "theme": "openings",
-        "themeLabel": "新規開業ホテル",
-        "highlight": false,
-        "headline": "「コートヤード・バイ・マリオット新横浜駅」開業 旧アソシア刷新、訪日客比率7割目指す",
-        "body": "JR東海ホテルズは12月18日、東海道新幹線の新横浜駅直上に「コートヤード・バイ・マリオット新横浜駅」を開業した。7月から休館していた「ホテルアソシア新横浜」を改装・リブランドしたもので、マリオット・インターナショナルの",
-        "note": "",
-        "noteLabel": "",
-        "sources": [
-          {
-            "url": "https://www.traicy.com/posts/20261218397950/",
-            "label": "traicy.com"
           }
         ],
         "companies": false
@@ -2272,30 +2248,6 @@
           }
         ],
         "companies": true
-      },
-      {
-        "id": "news-56f41c10",
-        "date": "2026-12-18",
-        "dateLabel": "12/18（金）",
-        "weekday": "金",
-        "feed": "industry",
-        "feedLabel": "スカイバジェット",
-        "category": "✈️ 国際線",
-        "categoryLabel": "✈️ 国際線",
-        "theme": "flights",
-        "themeLabel": "新規フライト情報",
-        "highlight": false,
-        "headline": "ANAウイングス、大分空港発の本田航空訓練機事故で出向中の機長ら2名の逝去を報告",
-        "body": "",
-        "note": "",
-        "noteLabel": "",
-        "sources": [
-          {
-            "url": "https://sky-budget.com/2026/12/18/ana-wings-news-2/",
-            "label": "sky-budget.com"
-          }
-        ],
-        "companies": false
       },
       {
         "id": "news-fb1f5ca6",
